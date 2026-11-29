@@ -2,7 +2,7 @@ name: Instagram posten
 
 on:
   schedule:
-    - cron: "5 * * * *"   # stündlich; postet, was laut schedule.json fällig ist
+    - cron: "45 * * * *"   # stündlich; postet, was laut schedule.json fällig ist
   workflow_dispatch:
     inputs:
       post_id:

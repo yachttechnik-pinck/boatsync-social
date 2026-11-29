@@ -9,7 +9,7 @@ Umgebung:
 Nur Python-Standardbibliothek.
 """
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 _TOK = os.environ.get("IG_ACCESS_TOKEN", "")
 # Instagram-Login-Token beginnen mit "IG", Facebook-/Unified-Login-Token mit "EAA".
@@ -21,6 +21,8 @@ SCHEDULE = os.path.join(ROOT, "schedule.json")
 POSTED = os.path.join(ROOT, "posted.json")
 DRY = os.environ.get("DRY_RUN") == "1"
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
+# Läufe starten :45, GitHub verzögert oft; bis 20 Min. vor Termin gilt ein Beitrag als fällig.
+EARLY = timedelta(minutes=20)
 BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
 
 
@@ -122,7 +124,7 @@ def main():
             raise SystemExit(f"Beitrag {only} nicht in schedule.json")
     else:
         due = [p for p in schedule
-               if p["id"] not in posted and datetime.fromisoformat(p["when"]) <= now]
+               if p["id"] not in posted and datetime.fromisoformat(p["when"]) <= now + EARLY]
         due.sort(key=lambda p: p["when"])
     if not due:
         nxt = sorted((p for p in schedule if p["id"] not in posted), key=lambda p: p["when"])
