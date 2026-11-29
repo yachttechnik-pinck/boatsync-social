@@ -2,7 +2,7 @@
 """Verlängert den Token und gibt den neuen Token aus (stdout). Der Workflow schreibt ihn ins Secret.
 Instagram-Login-Token (IG...): ig_refresh_token, gilt danach wieder 60 Tage.
 Facebook-/Unified-Token (EAA...): Tausch gegen langlebigen Token, braucht META_APP_ID und META_APP_SECRET.
-Läuft der Token nie ab, wird er unverändert ausgegeben."""
+Läuft der Token nie ab, wird nur geprüft, ob er gültig ist (keine Ausgabe)."""
 import json, os, sys, urllib.error, urllib.parse, urllib.request
 
 V = os.environ.get("IG_API_VERSION", "v22.0")
@@ -20,14 +20,16 @@ def get(url, **q):
 
 
 if tok.startswith("EAA"):
-    info = get(f"https://graph.facebook.com/{V}/debug_token", input_token=tok, access_token=tok).get("data", {})
-    if info.get("expires_at") == 0:
-        print("Token läuft nicht ab, keine Erneuerung nötig", file=sys.stderr)
-        print(tok)
-        sys.exit(0)
     app_id, secret = os.environ.get("META_APP_ID"), os.environ.get("META_APP_SECRET")
     if not (app_id and secret):
         sys.exit("META_APP_ID oder META_APP_SECRET fehlt")
+    info = get(f"https://graph.facebook.com/{V}/debug_token", input_token=tok,
+               access_token=f"{app_id}|{secret}").get("data", {})
+    if not info.get("is_valid"):
+        sys.exit("Token ungültig. Neuen Token in der Meta-App erzeugen und Secret IG_ACCESS_TOKEN ersetzen.")
+    if info.get("expires_at") == 0:
+        print("Token gültig und läuft nicht ab, keine Erneuerung nötig", file=sys.stderr)
+        sys.exit(0)  # keine Ausgabe = Secret bleibt unverändert
     d = get(f"https://graph.facebook.com/{V}/oauth/access_token", grant_type="fb_exchange_token",
             client_id=app_id, client_secret=secret, fb_exchange_token=tok)
 else:
