@@ -24,22 +24,28 @@
     "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nAnd the number almost nobody shows you: charge cycles. Most owners are surprised how few they have actually used, and how much life their battery still has.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
   },
   {
-    "id": "p03-privacy",
+    "id": "p05-twa-wrong",
     "when": "2026-12-02T18:00:00+00:00",
-    "type": "image",
+    "type": "carousel",
     "media": [
-      "m/p03-privacy/1.jpg"
+      "m/p05-twa-wrong/1.jpg",
+      "m/p05-twa-wrong/2.jpg",
+      "m/p05-twa-wrong/3.jpg",
+      "m/p05-twa-wrong/4.jpg",
+      "m/p05-twa-wrong/5.jpg"
     ],
-    "caption": "Your boat's data is yours.\n\nBoatSync has no account, no tracking and no ads. Everything stays on your device. Export only happens when you share it.\n\nAnd it only reads: nothing is ever written to your boat's network.\n\n#sailing #privacy #boatlife #sailinglife #yachting"
+    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash from the sails or the TWA table.\n\nSwipe to see what it looks like before and after calibration.\n\nWith BoatSync:\n1. Record a normal day of sailing\n2. The app analyses every tack\n3. Enter one correction value in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
   },
   {
-    "id": "p05-reel-twa",
+    "id": "p07-compass",
     "when": "2026-12-06T18:00:00+00:00",
-    "type": "reel",
+    "type": "carousel",
     "media": [
-      "m/p05-reel-twa/reel-01-twa-wrong-EN.mp4"
+      "m/p07-compass/1.jpg",
+      "m/p07-compass/2.jpg",
+      "m/p07-compass/3.jpg"
     ],
-    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
+    "caption": "Is your compass pointing straight?\n\nIf it's twisted against the boat's axis, every heading, true wind direction and current calculation is off.\n\nWith BoatSync: motor two full circles, the app removes the current and tells you the alignment error and how good your deviation is.\n\nSave this for your next calibration day.\n\n#sailing #compass #marineelectronics #sailingtips #yachting"
   },
   {
     "id": "p01-intro",
@@ -53,24 +59,24 @@
     "caption": "Hello sailors. We're boatsync.\n\nWe build apps for sailors and boat owners: read your instruments live, log every day on the water, calibrate compass, log and wind properly, and keep an eye on your lithium batteries.\n\nEverything is built on board and tested at sea.\n\nFollow along while we get ready for launch.\n\n#sailing #sailboat #yachting #sailinglife #boatlife"
   },
   {
-    "id": "p07-compass",
+    "id": "p06-thea",
     "when": "2026-12-09T18:00:00+00:00",
     "type": "carousel",
     "media": [
-      "m/p07-compass/1.jpg",
-      "m/p07-compass/2.jpg",
-      "m/p07-compass/3.jpg"
+      "m/p06-thea/1.jpg",
+      "m/p06-thea/2.jpg",
+      "m/p06-thea/3.jpg"
     ],
-    "caption": "Is your compass pointing straight?\n\nIf it's twisted against the boat's axis, every heading, true wind direction and current calculation is off.\n\nWith BoatSync: motor two full circles, the app removes the current and tells you the alignment error and how good your deviation is.\n\nSave this for your next calibration day.\n\n#sailing #compass #marineelectronics #sailingtips #yachting"
+    "caption": "Our lab floats.\n\nThea is a Hallberg-Rassy Mistral 33 with B&G Zeus, Vulcan and an H5000 processor. Every BoatSync feature is recorded, tested and calibrated on her before it ships: 600 data channels, raw logs of every test sail, replayed with every update.\n\nNext up: your boat. What do you sail, and which electronics are on board?\n\n#hallbergrassy #sailboat #sailing #marineelectronics #yachting"
   },
   {
-    "id": "p06-thea",
+    "id": "p13-reel-twa",
     "when": "2026-12-13T18:00:00+00:00",
-    "type": "image",
+    "type": "reel",
     "media": [
-      "m/p06-thea/1.jpg"
+      "m/p13-reel-twa/reel-01-twa-wrong-EN.mp4"
     ],
-    "caption": "Meet Thea, our test boat.\n\nA Hallberg-Rassy Mistral 33 with B&G electronics. Every feature in BoatSync is recorded, tested and calibrated on board before it ships.\n\nWhat's your boat? Tell us below\n\n#hallbergrassy #sailboat #sailing #boatlife #yachting"
+    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
   },
   {
     "id": "p08-log",
@@ -91,9 +97,10 @@
       "m/p02-boatsync/1.jpg",
       "m/p02-boatsync/2.jpg",
       "m/p02-boatsync/3.jpg",
-      "m/p02-boatsync/4.jpg"
+      "m/p02-boatsync/4.jpg",
+      "m/p02-boatsync/5.jpg"
     ],
-    "caption": "Meet BoatSync: instruments, logbook and calibration in one app.\n\n• Live: TWA, AWA, TWS, BSP, SOG, VMG, heading, depth and more\n• Logbook: every day on the water, with CSV and raw NMEA export\n• Calibration: compass, log, wind sensor and true wind, step by step\n\nWorks with any NMEA 0183 server on your onboard Wi-Fi, tested with B&G electronics.\n\nComing soon to the App Store.\n\n#sailing #marineelectronics #nmea #sailboat #yachting"
+    "caption": "Meet BoatSync: instruments, logbook and calibration in one app.\n\n• Live: TWA, AWA, TWS, BSP, SOG, VMG, heading, depth and more\n• Logbook: every day on the water, with CSV and raw NMEA export\n• Calibration: compass, log, wind sensor and true wind, step by step\n\nWorks with any NMEA 0183 server on your onboard Wi-Fi, tested with B&G electronics.\n\nNo account, no tracking, no ads. Your data stays on your phone.\n\nComing soon to the App Store.\n\n#sailing #marineelectronics #nmea #sailboat #yachting"
   },
   {
     "id": "p09-night",
