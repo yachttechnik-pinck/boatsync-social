@@ -1,5 +1,7 @@
 # Content-Plan Instagram
 
+**Vorschau mit allen Bildern und Captions:** https://yachttechnik-pinck.github.io/boatsync-social/plan.html
+
 Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 
 | Termin | ID | Format | Thema |

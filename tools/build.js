@@ -23,5 +23,7 @@ const ROOT=path.dirname(__dirname);
   schedule.push({id:post.id,when:post.when,type:post.type,media,caption:post.caption});
  }
  fs.writeFileSync(path.join(ROOT,'schedule.json'),JSON.stringify(schedule,null,2));
+ const tpl=fs.readFileSync(path.join(ROOT,'tools/plan.html'),'utf8');
+ fs.writeFileSync(path.join(ROOT,'docs/plan.html'),tpl.replace('__SCHEDULE__',JSON.stringify(schedule).replace(/</g,'\\u003c')));
  await b.close();console.log(`${schedule.length} Beiträge gebaut`);
 })();
