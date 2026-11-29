@@ -1,0 +1,121 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(barlow.ttf)}
+:root{--bg:#0a0f16;--card:#121a24;--line:#223040;--mut:#8a97a6;--g:#2fd39a;--b:#3cc0f5;--o:#ffa31a;--r:#ff5a5a}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:var(--bg)}
+body{font-family:Inter,sans-serif;color:#fff;position:relative;background:radial-gradient(ellipse at 50% 30%,#14222f 0%,#0a0f16 65%)}
+body.night{background:radial-gradient(ellipse at 50% 30%,#1a0606 0%,#070303 70%)}
+.brand{position:absolute;left:72px;top:64px;display:flex;align-items:center;gap:18px;font-weight:700;font-size:34px;letter-spacing:-.5px}
+.brand img{width:56px;height:56px;border-radius:14px}
+.brand span{color:var(--mut);font-weight:500}
+.count{position:absolute;right:72px;top:76px;font-size:28px;color:var(--mut);font-family:Barlow}
+.kicker{font-size:30px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--g);margin-bottom:22px}
+h1{font-size:92px;line-height:1.02;margin:0;font-weight:800;letter-spacing:-2.5px}
+h1.s{font-size:76px}
+.sub{font-size:38px;line-height:1.35;color:#c4cfda;margin-top:30px;font-weight:500}
+.g{color:var(--g)}.b{color:var(--b)}.o{color:var(--o)}.r{color:var(--r)}
+.wrap{position:absolute;left:72px;right:72px;top:190px}
+.gfx{position:absolute;left:0;right:0;bottom:120px;display:flex;justify-content:center}
+.foot{position:absolute;left:72px;right:72px;bottom:56px;font-size:26px;color:#5d6b7a;display:flex;justify-content:space-between}
+.swipe{color:var(--g);font-weight:700}
+.list{margin-top:44px;display:flex;flex-direction:column;gap:26px}
+.item{background:var(--card);border-radius:30px;padding:30px 36px;display:flex;gap:28px;align-items:flex-start}
+.item .n{font-family:Barlow;font-size:56px;color:var(--g);min-width:56px;line-height:1}
+.item .t{font-size:40px;font-weight:700;line-height:1.15}
+.item .d{font-size:31px;color:#aab6c3;margin-top:8px;line-height:1.35;font-weight:500}
+.stat{font-family:Barlow;font-weight:600;font-size:300px;line-height:.9;letter-spacing:-6px}
+.num{font-family:Barlow;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(3,280px);gap:22px}
+.tile{border-radius:30px;padding:24px 28px;background:#152330}
+.tile .k{font-size:30px;font-weight:700}
+.tile .v{font-family:Barlow;font-weight:600;font-size:86px;line-height:1.05}
+.tile .u{font-size:26px;color:var(--mut)}
+.night .tile{background:#1c0808}.night .tile .k,.night .tile .v,.night .tile .u{color:#ff3b30}
+.night .tile .u{opacity:.7}
+table.csv{border-collapse:collapse;font-family:'JetBrains Mono',monospace;font-size:27px;background:var(--card);border-radius:24px;overflow:hidden}
+table.csv td{padding:14px 20px;border-bottom:1px solid var(--line);color:#c4cfda}
+table.csv tr:first-child td{color:var(--g);font-weight:700}
+</style></head><body>
+<div class="brand"><img src="icon.png">boatsync<span>.cloud</span></div>
+<div class="count" id="count"></div>
+<div class="wrap" id="wrap"></div>
+<div class="gfx" id="gfx"></div>
+<div class="foot" id="foot"></div>
+<script>
+const G={
+rose:(o={})=>{let tk='';for(let i=0;i<36;i++){const a=i*10*Math.PI/180,r1=i%9==0?232:244,r2=278;tk+=`<line x1="${Math.sin(a)*r1}" y1="${-Math.cos(a)*r1}" x2="${Math.sin(a)*r2}" y2="${-Math.cos(a)*r2}" stroke="#3a4b5e" stroke-width="${i%9==0?6:3}"/>`}
+ const twa=(o.twa??-45)*Math.PI/180,awa=(o.awa??-29)*Math.PI/180;
+ return `<svg width="640" height="640" viewBox="-320 -320 640 640"><circle r="260" fill="none" stroke="#1c2733" stroke-width="38"/>
+ <path d="M-14,-262 A262,262 0 0 1 120,-232" stroke="#1f5a45" stroke-width="38" fill="none" opacity=".7"/><path d="M-14,-262 A262,262 0 0 0 -150,-215" stroke="#5a3d12" stroke-width="38" fill="none" opacity=".7"/>${tk}
+ <path d="M0,-140 C45,-70 50,30 32,120 L-32,120 C-50,30 -45,-70 0,-140Z" fill="#1d2a38" stroke="#3a4b5e" stroke-width="4"/>
+ <g transform="rotate(${o.twa??-45})"><path d="M0,-300 L-26,-252 L26,-252Z" fill="#2fd39a"/></g>
+ <circle cx="${Math.sin(awa)*262}" cy="${-Math.cos(awa)*262}" r="22" fill="#3cc0f5"/>
+ <text y="-62" text-anchor="middle" font-size="34" fill="#8a97a6" font-family="Inter" font-weight="600">TWS 12.0 kn · TWA</text>
+ <text y="44" text-anchor="middle" font-size="130" fill="#fff" font-family="Barlow" font-weight="600">${Math.abs(o.twa??45)}°</text>
+ <text y="96" text-anchor="middle" font-size="36" fill="#ffa31a" font-family="Inter" font-weight="700">Port</text>
+ <text y="150" text-anchor="middle" font-size="36" fill="#3cc0f5" font-family="Inter" font-weight="700">AWA ${Math.abs(o.awa??29)}°</text></svg>`},
+tiles:(o={})=>{const t=o.t||[['BSP','6.42','kn','#2fd39a','#13261f'],['SOG','6.18','kn','#2fd39a','#13261f'],['VMG','4.51','kn','#2fd39a','#13261f'],['HDG','311°','heading','#ffa31a','#24221a'],['COG','316°','over ground','#ffa31a','#24221a'],['TWD','266°','true','#3cc0f5','#13232f'],['AWS','16.0','kn','#3cc0f5','#13232f'],['Depth','15.6','m','#b48cff','#1d1d2e'],['Water','16.8','°C','#b48cff','#1d1d2e']];
+ return `<div class="tiles">${t.slice(0,o.n||9).map(x=>`<div class="tile" style="background:${x[4]}"><div class="k" style="color:${x[3]}">${x[0]}</div><div class="v">${x[1]}</div><div class="u">${x[2]}</div></div>`).join('')}</div>`},
+night:()=>`<div class="tiles">${[['BSP','6.42','kn'],['TWA','45°','port'],['TWS','12.0','kn'],['HDG','311°','heading'],['SOG','6.18','kn'],['Depth','15.6','m']].map(x=>`<div class="tile"><div class="k">${x[0]}</div><div class="v">${x[1]}</div><div class="u">${x[2]}</div></div>`).join('')}</div>`,
+chart:(o={})=>{const X0=40,X1=880,Y0=40,Y1=380,N=240,legs=8;const yOf=v=>Y0+(1-(v-238)/22)*(Y1-Y0);
+ const pts=c=>{let p=[];for(let i=0;i<=N;i++){const x=X0+(X1-X0)*i/N,leg=Math.floor(i/(N/legs));const v=249+(c?0:(leg%2?4:-4))+Math.sin(i*12.99)*0.6+Math.sin(i*4.1)*0.4;p.push(x.toFixed(1)+','+yOf(v).toFixed(1))}return 'M'+p.join('L')};
+ return `<svg width="920" height="440"><rect width="920" height="440" rx="30" fill="#121a24"/>${o.cor?`<path d="${pts(false)}" stroke="#3cc0f5" stroke-width="7" fill="none" opacity=".25"/><path d="${pts(true)}" stroke="#2fd39a" stroke-width="8" fill="none"/>`:`<path d="${pts(false)}" stroke="#3cc0f5" stroke-width="8" fill="none"/>`}
+ <text x="40" y="420" font-size="28" fill="#8a97a6" font-family="Inter">${o.label||'True wind direction across 8 tacks'}</text></svg>`},
+compass:()=>{let tk='';for(let i=0;i<72;i++){const a=i*5*Math.PI/180,r1=i%18==0?200:i%2?222:212,r2=240;tk+=`<line x1="${Math.sin(a)*r1}" y1="${-Math.cos(a)*r1}" x2="${Math.sin(a)*r2}" y2="${-Math.cos(a)*r2}" stroke="#4a5d72" stroke-width="${i%18==0?6:3}"/>`}
+ const L=['N','E','S','W'].map((t,i)=>{const a=i*Math.PI/2;return `<text x="${Math.sin(a)*165}" y="${-Math.cos(a)*165+16}" text-anchor="middle" font-size="44" font-family="Inter" font-weight="800" fill="${i?'#8a97a6':'#ff5a5a'}">${t}</text>`}).join('');
+ return `<svg width="560" height="560" viewBox="-280 -280 560 560"><circle r="250" fill="#121a24"/>${tk}${L}
+ <line x1="0" y1="-250" x2="0" y2="-120" stroke="#3cc0f5" stroke-width="6" stroke-dasharray="12 10"/>
+ <g transform="rotate(2.5)"><line x1="0" y1="-250" x2="0" y2="-120" stroke="#2fd39a" stroke-width="8"/></g>
+ <text y="30" text-anchor="middle" font-size="110" font-family="Barlow" font-weight="600" fill="#2fd39a">+2.5°</text>
+ <text y="80" text-anchor="middle" font-size="30" font-family="Inter" fill="#8a97a6">alignment error</text></svg>`},
+log:()=>{const X0=40,X1=880;let a=[],b=[];for(let i=0;i<=200;i++){const x=X0+(X1-X0)*i/200;const s=6.4+Math.sin(i/14)*0.5+Math.sin(i*7.3)*0.08;a.push(x+','+(380-(s-4)*95));b.push(x+','+(380-(s/1.053-4)*95))}
+ return `<svg width="920" height="440"><rect width="920" height="440" rx="30" fill="#121a24"/><path d="M${a.join('L')}" stroke="#2fd39a" stroke-width="7" fill="none"/><path d="M${b.join('L')}" stroke="#3cc0f5" stroke-width="7" fill="none"/>
+ <text x="40" y="60" font-size="30" fill="#2fd39a" font-family="Inter" font-weight="700">SOG (GPS)</text><text x="260" y="60" font-size="30" fill="#3cc0f5" font-family="Inter" font-weight="700">BSP (log)</text>
+ <text x="880" y="410" text-anchor="end" font-size="64" fill="#fff" font-family="Barlow" font-weight="600">×1.053</text></svg>`},
+battery:()=>`<svg width="900" height="430"><rect width="900" height="430" rx="34" fill="#121a24"/>
+ <text x="50" y="80" font-size="34" fill="#8a97a6" font-family="Inter" font-weight="600">Service battery · LiFePO₄ 200 Ah</text>
+ <rect x="50" y="120" width="720" height="150" rx="26" fill="none" stroke="#3a4b5e" stroke-width="6"/><rect x="772" y="160" width="28" height="70" rx="8" fill="#3a4b5e"/>
+ <rect x="66" y="136" width="${688*.82}" height="118" rx="16" fill="#2fd39a"/>
+ <text x="90" y="226" font-size="80" fill="#0a0f16" font-family="Barlow" font-weight="600">82 %</text>
+ <text x="50" y="350" font-size="54" fill="#fff" font-family="Barlow" font-weight="600">≈ 31 h left</text>
+ <text x="50" y="395" font-size="30" fill="#8a97a6" font-family="Inter">at current draw · −5.2 A · 13.28 V</text></svg>`,
+cells:()=>`<svg width="900" height="400"><rect width="900" height="400" rx="34" fill="#121a24"/>${[3.321,3.319,3.322,3.318].map((v,i)=>`<g transform="translate(${70+i*200},60)"><rect width="140" height="220" rx="20" fill="#1c2733"/><rect y="${220-200*(v-3.0)/0.4}" width="140" height="${200*(v-3.0)/0.4}" rx="20" fill="#2fd39a" opacity=".85"/><text x="70" y="280" dy="40" text-anchor="middle" font-size="40" fill="#fff" font-family="Barlow" font-weight="600">${v.toFixed(3)} V</text><text x="70" y="-14" text-anchor="middle" font-size="28" fill="#8a97a6" font-family="Inter">Cell ${i+1}</text></g>`).join('')}</svg>`,
+boat:()=>`<svg width="649" height="700" viewBox="0 0 760 820" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#223040" stroke-width="2" stroke-dasharray="6 8"><line x1="60" y1="642" x2="700" y2="642"/><line x1="414" y1="8" x2="414" y2="770"/></g>
+ <path d="M414,30 L328,38 Q262,300 212,554 L414,560Z" fill="rgba(47,211,154,.14)" stroke="#2fd39a" stroke-width="4"/>
+ <path d="M328,38 L414,30" stroke="#2fd39a" stroke-width="6"/>
+ <g stroke="#2fd39a" stroke-width="1.5" opacity=".5"><line x1="396" y1="120" x2="308" y2="127"/><line x1="396" y1="220" x2="283" y2="229"/><line x1="396" y1="320" x2="260" y2="331"/><line x1="396" y1="420" x2="240" y2="432"/></g>
+ <path d="M418,152 L588,603 L442,580Z" fill="rgba(60,192,245,.14)" stroke="#3cc0f5" stroke-width="4"/>
+ <g stroke="#8a97a6" stroke-width="2"><line x1="414" y1="24" x2="176" y2="610"/><line x1="414" y1="146" x2="604" y2="605"/><line x1="414" y1="230" x2="398" y2="237"/><line x1="414" y1="370" x2="396" y2="378"/></g>
+ <line x1="414" y1="22" x2="414" y2="608" stroke="#e6edf3" stroke-width="6"/>
+ <line x1="414" y1="560" x2="208" y2="556" stroke="#e6edf3" stroke-width="5"/>
+ <path d="M590,605 L618,605" stroke="#e6edf3" stroke-width="5"/>
+ <path d="M170,612 L592,605 L588,648 Q480,662 384,663 Q262,660 182,636 Z" fill="#16212d" stroke="#e6edf3" stroke-width="4"/>
+ <path d="M200,618 L430,614" stroke="#3a4b5e" stroke-width="3"/>
+ <path d="M392,663 L403,663 L397,738 L387,738Z" fill="#16212d" stroke="#e6edf3" stroke-width="4"/>
+ <ellipse cx="388" cy="743" rx="54" ry="10" fill="#16212d" stroke="#e6edf3" stroke-width="4"/>
+ <path d="M214,650 L229,652 L225,712 L212,712Z" fill="#16212d" stroke="#e6edf3" stroke-width="4"/>
+ <path d="M40,652 Q130,642 220,652 T400,652 T580,652 T730,652" stroke="#3cc0f5" stroke-width="3" opacity=".45"/>
+ <text x="70" y="800" font-size="22" fill="#5d6b7a" font-family="JetBrains Mono">LOA 15.85 m</text>
+ <text x="690" y="800" text-anchor="end" font-size="22" fill="#5d6b7a" font-family="JetBrains Mono">TP52 · sketch</text></svg>`,
+csv:()=>`<table class="csv"><tr><td>time_utc</td><td>bsp</td><td>tws</td><td>twa</td><td>twa_corr</td></tr>${[['14:01:05','6.42','12.1','44.8','42.3'],['14:01:06','6.45','12.3','45.1','42.6'],['14:01:07','6.47','12.0','45.0','42.5'],['14:01:08','6.44','11.8','44.6','42.1']].map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')}</table>`,
+zeros:()=>`<div style="display:flex;gap:40px">${[['0','accounts'],['0','tracking'],['0','ads']].map(x=>`<div style="background:#121a24;border-radius:34px;width:270px;padding:30px 0;text-align:center"><div class="num g" style="font-size:200px;line-height:1">${x[0]}</div><div style="font-size:36px;font-weight:700;color:#c4cfda">${x[1]}</div></div>`).join('')}</div>`,
+bignum:(o={})=>`<div style="text-align:center"><div class="num g" style="font-size:300px;line-height:1">${o.v}</div><div style="font-size:36px;color:#8a97a6;font-weight:600">${o.l}</div></div>`,
+apps:()=>`<div style="display:flex;gap:30px">${[['BoatSync','Instruments · Log · Calibration','Coming soon','#2fd39a'],['Battery app','Lithium batteries via Bluetooth','In development','#ffa31a']].map(x=>`<div style="background:#121a24;border-radius:34px;width:430px;padding:40px"><div style="font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:${x[3]}">${x[2]}</div><div style="font-size:54px;font-weight:800;margin-top:14px">${x[0]}</div><div style="font-size:31px;color:#aab6c3;margin-top:12px;line-height:1.3">${x[1]}</div></div>`).join('')}</div>`,
+};
+window.renderSlide=function(s,idx,total){
+ document.body.className=s.night?'night':'';
+ document.getElementById('count').textContent=total>1?`${idx+1}/${total}`:'';
+ let h='';
+ if(s.kicker)h+=`<div class="kicker">${s.kicker}</div>`;
+ if(s.stat)h+=`<div class="stat ${s.statClass||'g'}">${s.stat}</div>`;
+ if(s.title)h+=`<h1 class="${s.small?'s':''}">${s.title}</h1>`;
+ if(s.sub)h+=`<div class="sub">${s.sub}</div>`;
+ if(s.items)h+=`<div class="list">${s.items.map((it,i)=>`<div class="item"><div class="n">${it.n||i+1}</div><div><div class="t">${it.t}</div>${it.d?`<div class="d">${it.d}</div>`:''}</div></div>`).join('')}</div>`;
+ document.getElementById('wrap').innerHTML=h;
+ const gx=document.getElementById('gfx');gx.innerHTML=s.gfx?G[s.gfx](s.gfxOpt||{}):'';
+ gx.style.bottom=(s.gfxBottom??120)+'px';
+ document.getElementById('foot').innerHTML=`<span>${s.note||''}</span>${total>1&&idx==0?'<span class="swipe">Swipe →</span>':(idx==total-1&&total>1?'<span>Follow for more</span>':'')}`;
+}
+</script></body></html>

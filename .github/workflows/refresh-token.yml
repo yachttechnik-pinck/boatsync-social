@@ -1,0 +1,23 @@
+name: Instagram-Token erneuern
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"   # jeden Montag 03:17 UTC; Token gilt 60 Tage
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Token erneuern und Secret aktualisieren
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: |
+          NEW=$(python3 scripts/refresh_token.py)
+          echo "::add-mask::$NEW"
+          printf '%s' "$NEW" | gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY"
+          echo "Secret IG_ACCESS_TOKEN aktualisiert."

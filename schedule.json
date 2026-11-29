@@ -1,0 +1,123 @@
+[
+  {
+    "id": "p01-intro",
+    "when": "2026-12-08T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p01-intro/1.jpg",
+      "m/p01-intro/2.jpg",
+      "m/p01-intro/3.jpg"
+    ],
+    "caption": "Hello sailors. We're boatsync.\n\nWe build apps for sailors and boat owners: read your instruments live, log every day on the water, calibrate compass, log and wind properly, and keep an eye on your lithium batteries.\n\nEverything is built on board and tested at sea.\n\nFollow along while we get ready for launch.\n\n#sailing #sailboat #yachting #sailinglife #boatlife"
+  },
+  {
+    "id": "p02-boatsync",
+    "when": "2026-12-10T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p02-boatsync/1.jpg",
+      "m/p02-boatsync/2.jpg",
+      "m/p02-boatsync/3.jpg",
+      "m/p02-boatsync/4.jpg"
+    ],
+    "caption": "Meet BoatSync: instruments, logbook and calibration in one app.\n\n• Live: TWA, AWA, TWS, BSP, SOG, VMG, heading, depth and more\n• Logbook: every day on the water, with CSV and raw NMEA export\n• Calibration: compass, log, wind sensor and true wind, step by step\n\nWorks with any NMEA 0183 server on your onboard Wi-Fi, tested with B&G electronics.\n\nComing soon to the App Store.\n\n#sailing #marineelectronics #nmea #sailboat #yachting"
+  },
+  {
+    "id": "p03-privacy",
+    "when": "2026-12-13T18:00:00+00:00",
+    "type": "image",
+    "media": [
+      "m/p03-privacy/1.jpg"
+    ],
+    "caption": "Your boat's data is yours.\n\nBoatSync has no account, no tracking and no ads. Everything stays on your device. Export only happens when you share it.\n\nAnd it only reads: nothing is ever written to your boat's network.\n\n#sailing #privacy #boatlife #sailinglife #yachting"
+  },
+  {
+    "id": "p04-why-calibrate",
+    "when": "2026-12-15T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p04-why-calibrate/1.jpg",
+      "m/p04-why-calibrate/2.jpg",
+      "m/p04-why-calibrate/3.jpg"
+    ],
+    "caption": "Why calibrate your instruments?\n\nTrue wind is calculated from boat speed, heading and apparent wind. A log that reads 5 % low or a compass that's 3° off quietly breaks your true wind, your laylines and your polars.\n\nThe order matters: compass, log, wind sensor, true wind. BoatSync guides you through all four.\n\nSave this for your next season prep.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p05-reel-twa",
+    "when": "2026-12-17T18:00:00+00:00",
+    "type": "reel",
+    "media": [
+      "m/p05-reel-twa/reel-01-twa-wrong-EN.mp4"
+    ],
+    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
+  },
+  {
+    "id": "p06-thea",
+    "when": "2026-12-20T18:00:00+00:00",
+    "type": "image",
+    "media": [
+      "m/p06-thea/1.jpg"
+    ],
+    "caption": "Meet Thea, our test boat.\n\nA Hallberg-Rassy Mistral 33 with B&G electronics. Every feature in BoatSync is recorded, tested and calibrated on board before it ships.\n\nWhat's your boat? Tell us below\n\n#hallbergrassy #sailboat #sailing #boatlife #yachting"
+  },
+  {
+    "id": "p07-compass",
+    "when": "2026-12-22T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p07-compass/1.jpg",
+      "m/p07-compass/2.jpg",
+      "m/p07-compass/3.jpg"
+    ],
+    "caption": "Is your compass pointing straight?\n\nIf it's twisted against the boat's axis, every heading, true wind direction and current calculation is off.\n\nWith BoatSync: motor two full circles, the app removes the current and tells you the alignment error and how good your deviation is.\n\nSave this for your next calibration day.\n\n#sailing #compass #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p08-log",
+    "when": "2026-12-24T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p08-log/1.jpg",
+      "m/p08-log/2.jpg",
+      "m/p08-log/3.jpg"
+    ],
+    "caption": "Is your log telling the truth?\n\nCompare boat speed through water with speed over ground on a leg and its reciprocal. The current cancels out, what's left is your log error.\n\nBoatSync finds the legs, removes the current and gives you a correction factor for your plotter.\n\nMerry Christmas from the boatsync crew\n\n#sailing #sailingtips #marineelectronics #sailboat #yachting"
+  },
+  {
+    "id": "p09-night",
+    "when": "2026-12-27T18:00:00+00:00",
+    "type": "image",
+    "media": [
+      "m/p09-night/1.jpg"
+    ],
+    "caption": "Night watch? BoatSync switches to red.\n\nAll red, dimmed, screen stays on. Your eyes stay adapted to the dark and the crew can sleep.\n\n#nightsailing #sailing #offshoresailing #sailinglife #yachting"
+  },
+  {
+    "id": "p10-battery",
+    "when": "2026-12-29T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p10-battery/1.jpg",
+      "m/p10-battery/2.jpg",
+      "m/p10-battery/3.jpg"
+    ],
+    "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
+  },
+  {
+    "id": "p11-logbook",
+    "when": "2026-12-31T18:00:00+00:00",
+    "type": "image",
+    "media": [
+      "m/p11-logbook/1.jpg"
+    ],
+    "caption": "Your season, in data.\n\nBoatSync records every day on the water: duration, distance, top speed. Export as CSV with raw and corrected values, plus the full NMEA raw log for your own analysis.\n\nHappy New Year and fair winds for 2027!\n\n#sailing #sailingdata #boatlife #sailinglife #yachting"
+  },
+  {
+    "id": "p12-next",
+    "when": "2027-01-03T18:00:00+00:00",
+    "type": "image",
+    "media": [
+      "m/p12-next/1.jpg"
+    ],
+    "caption": "Your turn: what should we build next?\n\nA: Polars & target speeds\nB: Anchor watch\nC: Engine & tank monitoring\nD: Something else? Tell us!\n\nVote in the comments.\n\n#sailing #boatlife #sailinglife #sailboat #yachting"
+  }
+]

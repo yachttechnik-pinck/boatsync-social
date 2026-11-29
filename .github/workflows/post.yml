@@ -1,0 +1,44 @@
+name: Instagram posten
+
+on:
+  schedule:
+    - cron: "5 * * * *"   # stündlich; postet, was laut schedule.json fällig ist
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: "Bestimmten Beitrag sofort posten (ID aus schedule.json), leer = Zeitplan"
+        required: false
+      dry_run:
+        description: "Nur testen, nichts posten"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fälligen Beitrag posten
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          MEDIA_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          POST_ID: ${{ inputs.post_id }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python3 scripts/post.py
+      - name: Gepostete Beiträge merken
+        run: |
+          if ! git diff --quiet posted.json; then
+            git config user.name "boatsync-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add posted.json
+            git commit -m "Gepostet: $(date -u +%F\ %H:%M) UTC"
+            git push
+          fi
