@@ -1,5 +1,127 @@
 [
  {
+  "id": "p02a-calibration-simple",
+  "when": "2026-11-29T15:00:00+00:00",
+  "type": "carousel",
+  "slides": [
+   {
+    "kicker": "Calibration",
+    "title": "Calibration is<br><span class=\"r\">cryptic.</span>",
+    "sub": "Buried menus, offsets, tables. Most owners never touch it, and sail with wrong numbers.",
+    "gfx": "jargon",
+    "gfxBottom": 150
+   },
+   {
+    "kicker": "Our approach",
+    "title": "Make it<br><span class=\"g\">plug and play.</span>",
+    "items": [
+     {
+      "t": "Just go sailing",
+      "d": "BoatSync records in the background"
+     },
+     {
+      "t": "The app does the math",
+      "d": "Finds the right legs and tacks, removes the current"
+     },
+     {
+      "t": "One clear instruction",
+      "d": "Which menu, which value. Done."
+     }
+    ]
+   },
+   {
+    "kicker": "See the difference",
+    "title": "Before and after,<br><span class=\"g\">at a glance.</span>",
+    "sub": "Every correction shows its effect on your own data before you enter it.",
+    "gfx": "chart",
+    "gfxOpt": {
+     "cor": true,
+     "label": "True wind direction, before (blue) and after (green)"
+    },
+    "gfxBottom": 140
+   },
+   {
+    "kicker": "For every sailor",
+    "title": "No engineering<br>degree <span class=\"g\">required.</span>",
+    "items": [
+     {
+      "n": "A",
+      "t": "Cruiser",
+      "d": "One value for your chartplotter"
+     },
+     {
+      "n": "B",
+      "t": "Racer",
+      "d": "Tables for your performance processor"
+     }
+    ]
+   }
+  ],
+  "caption": "Instrument calibration has always been cryptic: buried menus, offsets, damping, correction tables. That's why most boats sail with wrong numbers.\n\nWe want to change that. BoatSync makes calibration plug and play:\n\n• Go sailing, the app records in the background\n• It finds the right legs and tacks and does the math\n• It tells you exactly which value to enter, and where\n\nNo engineering degree required.\n\nComing soon to the App Store.\n\n#sailing #sailboat #marineelectronics #sailingtips #yachting"
+ },
+ {
+  "id": "p10-battery",
+  "when": "2026-11-29T18:00:00+00:00",
+  "type": "carousel",
+  "slides": [
+   {
+    "kicker": "Coming soon",
+    "title": "Will your battery<br><span class=\"o\">last the night?</span>",
+    "sub": "Our battery app finds lithium batteries via Bluetooth and shows what really matters.",
+    "gfx": "battery",
+    "gfxBottom": 110
+   },
+   {
+    "kicker": "Down to the cell",
+    "title": "See every<br><span class=\"g\">single cell.</span>",
+    "sub": "One weak cell is enough to shut down the whole battery.",
+    "gfx": "cells",
+    "gfxBottom": 140
+   },
+   {
+    "kicker": "Any brand",
+    "title": "One app for<br>all batteries.",
+    "items": [
+     {
+      "t": "Detects 54 BMS protocols",
+      "d": "No need to know what's inside"
+     },
+     {
+      "t": "Sorted by boat",
+      "d": "Service, starter, windlass"
+     },
+     {
+      "t": "JBD, LiTime, Daly, JK",
+      "d": "First drivers, more to come"
+     }
+    ]
+   }
+  ],
+  "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
+ },
+ {
+  "id": "p03-privacy",
+  "when": "2026-12-02T18:00:00+00:00",
+  "type": "image",
+  "slides": [
+   {
+    "kicker": "Our principle",
+    "title": "Your data<br>stays on <span class=\"g\">your phone.</span>",
+    "sub": "No account. No tracking. No ads. BoatSync only reads, it never writes to your boat's network.",
+    "gfx": "zeros",
+    "gfxBottom": 170
+   }
+  ],
+  "caption": "Your boat's data is yours.\n\nBoatSync has no account, no tracking and no ads. Everything stays on your device. Export only happens when you share it.\n\nAnd it only reads: nothing is ever written to your boat's network.\n\n#sailing #privacy #boatlife #sailinglife #yachting"
+ },
+ {
+  "id": "p05-reel-twa",
+  "when": "2026-12-06T18:00:00+00:00",
+  "type": "reel",
+  "video": "reel-01-twa-wrong-EN.mp4",
+  "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
+ },
+ {
   "id": "p01-intro",
   "when": "2026-12-08T18:00:00+00:00",
   "type": "carousel",
@@ -29,8 +151,117 @@
   "caption": "Hello sailors. We're boatsync.\n\nWe build apps for sailors and boat owners: read your instruments live, log every day on the water, calibrate compass, log and wind properly, and keep an eye on your lithium batteries.\n\nEverything is built on board and tested at sea.\n\nFollow along while we get ready for launch.\n\n#sailing #sailboat #yachting #sailinglife #boatlife"
  },
  {
+  "id": "p07-compass",
+  "when": "2026-12-09T18:00:00+00:00",
+  "type": "carousel",
+  "slides": [
+   {
+    "kicker": "Calibration · Compass",
+    "title": "Is your compass<br><span class=\"o\">pointing straight?</span>",
+    "sub": "A compass twisted against the boat's axis shifts every heading.",
+    "gfx": "compass",
+    "gfxBottom": 90
+   },
+   {
+    "kicker": "How it works",
+    "title": "Two circles<br>under engine.",
+    "items": [
+     {
+      "t": "Motor slowly in two full circles",
+      "d": "Calm water, 2 to 4 kn"
+     },
+     {
+      "t": "BoatSync estimates the current",
+      "d": "From the drift over full circles, and removes it"
+     },
+     {
+      "t": "Heading vs. course through water",
+      "d": "Gives alignment error and deviation quality"
+     }
+    ]
+   },
+   {
+    "kicker": "The result",
+    "title": "Two numbers.<br><span class=\"g\">One clear action.</span>",
+    "items": [
+     {
+      "t": "Alignment error",
+      "d": "e.g. +2.5°, enter as heading offset"
+     },
+     {
+      "t": "Deviation quality",
+      "d": "Very good / good / fair / poor. Recalibrate if fair or worse"
+     }
+    ]
+   }
+  ],
+  "caption": "Is your compass pointing straight?\n\nIf it's twisted against the boat's axis, every heading, true wind direction and current calculation is off.\n\nWith BoatSync: motor two full circles, the app removes the current and tells you the alignment error and how good your deviation is.\n\nSave this for your next calibration day.\n\n#sailing #compass #marineelectronics #sailingtips #yachting"
+ },
+ {
+  "id": "p06-thea",
+  "when": "2026-12-13T18:00:00+00:00",
+  "type": "image",
+  "slides": [
+   {
+    "kicker": "Our test boat",
+    "title": "Meet <span class=\"g\">Thea.</span>",
+    "sub": "Hallberg-Rassy Mistral 33 with B&G Zeus, Vulcan and H5000. Every BoatSync feature is tested on her before it ships.",
+    "gfx": "tiles",
+    "gfxBottom": 170,
+    "gfxOpt": {
+     "n": 6
+    }
+   }
+  ],
+  "caption": "Meet Thea, our test boat.\n\nA Hallberg-Rassy Mistral 33 with B&G electronics. Every feature in BoatSync is recorded, tested and calibrated on board before it ships.\n\nWhat's your boat? Tell us below\n\n#hallbergrassy #sailboat #sailing #boatlife #yachting"
+ },
+ {
+  "id": "p08-log",
+  "when": "2026-12-16T18:00:00+00:00",
+  "type": "carousel",
+  "slides": [
+   {
+    "kicker": "Calibration · Log",
+    "title": "Is your log<br><span class=\"b\">telling the truth?</span>",
+    "sub": "Compare speed through water with speed over ground, without the current.",
+    "gfx": "log",
+    "gfxBottom": 120
+   },
+   {
+    "kicker": "How it works",
+    "title": "Reciprocal<br>courses.",
+    "items": [
+     {
+      "t": "Run a leg on a steady course",
+      "d": "Engine or sail, at least a few minutes"
+     },
+     {
+      "t": "Run the same leg back",
+      "d": "Current cancels out between both legs"
+     },
+     {
+      "t": "BoatSync averages both",
+      "d": "Correction factor plus scatter as quality"
+     }
+    ]
+   },
+   {
+    "kicker": "The result",
+    "title": "One factor<br>for your <span class=\"g\">plotter.</span>",
+    "sub": "Enter it as a percentage in your chartplotter or as a factor in your performance processor.",
+    "gfx": "bignum",
+    "gfxOpt": {
+     "v": "×1.053",
+     "l": "example from our demo sail"
+    },
+    "gfxBottom": 220
+   }
+  ],
+  "caption": "Is your log telling the truth?\n\nCompare boat speed through water with speed over ground on a leg and its reciprocal. The current cancels out, what's left is your log error.\n\nBoatSync finds the legs, removes the current and gives you a correction factor for your plotter.\n\n#sailing #sailingtips #marineelectronics #sailboat #yachting"
+ },
+ {
   "id": "p02-boatsync",
-  "when": "2026-12-10T18:00:00+00:00",
+  "when": "2026-12-20T18:00:00+00:00",
   "type": "carousel",
   "slides": [
    {
@@ -84,23 +315,24 @@
   "caption": "Meet BoatSync: instruments, logbook and calibration in one app.\n\n• Live: TWA, AWA, TWS, BSP, SOG, VMG, heading, depth and more\n• Logbook: every day on the water, with CSV and raw NMEA export\n• Calibration: compass, log, wind sensor and true wind, step by step\n\nWorks with any NMEA 0183 server on your onboard Wi-Fi, tested with B&G electronics.\n\nComing soon to the App Store.\n\n#sailing #marineelectronics #nmea #sailboat #yachting"
  },
  {
-  "id": "p03-privacy",
-  "when": "2026-12-13T18:00:00+00:00",
+  "id": "p09-night",
+  "when": "2026-12-23T18:00:00+00:00",
   "type": "image",
   "slides": [
    {
-    "kicker": "Our principle",
-    "title": "Your data<br>stays on <span class=\"g\">your phone.</span>",
-    "sub": "No account. No tracking. No ads. BoatSync only reads, it never writes to your boat's network.",
-    "gfx": "zeros",
-    "gfxBottom": 170
+    "night": true,
+    "kicker": "<span style=\"color:#ff3b30\">Night mode</span>",
+    "title": "Keep your<br><span style=\"color:#ff3b30\">night vision.</span>",
+    "sub": "All red, dimmed, and the screen stays on. Readable at the helm without blinding the crew.",
+    "gfx": "night",
+    "gfxBottom": 120
    }
   ],
-  "caption": "Your boat's data is yours.\n\nBoatSync has no account, no tracking and no ads. Everything stays on your device. Export only happens when you share it.\n\nAnd it only reads: nothing is ever written to your boat's network.\n\n#sailing #privacy #boatlife #sailinglife #yachting"
+  "caption": "Night watch? BoatSync switches to red.\n\nAll red, dimmed, screen stays on. Your eyes stay adapted to the dark and the crew can sleep.\n\n#nightsailing #sailing #offshoresailing #sailinglife #yachting"
  },
  {
   "id": "p04-why-calibrate",
-  "when": "2026-12-15T18:00:00+00:00",
+  "when": "2026-12-27T18:00:00+00:00",
   "type": "carousel",
   "slides": [
    {
@@ -153,180 +385,8 @@
   "caption": "Why calibrate your instruments?\n\nTrue wind is calculated from boat speed, heading and apparent wind. A log that reads 5 % low or a compass that's 3° off quietly breaks your true wind, your laylines and your polars.\n\nThe order matters: compass, log, wind sensor, true wind. BoatSync guides you through all four.\n\nSave this for your next season prep.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
  },
  {
-  "id": "p05-reel-twa",
-  "when": "2026-12-17T18:00:00+00:00",
-  "type": "reel",
-  "video": "reel-01-twa-wrong-EN.mp4",
-  "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
- },
- {
-  "id": "p06-thea",
-  "when": "2026-12-20T18:00:00+00:00",
-  "type": "image",
-  "slides": [
-   {
-    "kicker": "Our test boat",
-    "title": "Meet <span class=\"g\">Thea.</span>",
-    "sub": "Hallberg-Rassy Mistral 33 with B&G Zeus, Vulcan and H5000. Every BoatSync feature is tested on her before it ships.",
-    "gfx": "tiles",
-    "gfxBottom": 170,
-    "gfxOpt": {
-     "n": 6
-    }
-   }
-  ],
-  "caption": "Meet Thea, our test boat.\n\nA Hallberg-Rassy Mistral 33 with B&G electronics. Every feature in BoatSync is recorded, tested and calibrated on board before it ships.\n\nWhat's your boat? Tell us below\n\n#hallbergrassy #sailboat #sailing #boatlife #yachting"
- },
- {
-  "id": "p07-compass",
-  "when": "2026-12-22T18:00:00+00:00",
-  "type": "carousel",
-  "slides": [
-   {
-    "kicker": "Calibration · Compass",
-    "title": "Is your compass<br><span class=\"o\">pointing straight?</span>",
-    "sub": "A compass twisted against the boat's axis shifts every heading.",
-    "gfx": "compass",
-    "gfxBottom": 90
-   },
-   {
-    "kicker": "How it works",
-    "title": "Two circles<br>under engine.",
-    "items": [
-     {
-      "t": "Motor slowly in two full circles",
-      "d": "Calm water, 2 to 4 kn"
-     },
-     {
-      "t": "BoatSync estimates the current",
-      "d": "From the drift over full circles, and removes it"
-     },
-     {
-      "t": "Heading vs. course through water",
-      "d": "Gives alignment error and deviation quality"
-     }
-    ]
-   },
-   {
-    "kicker": "The result",
-    "title": "Two numbers.<br><span class=\"g\">One clear action.</span>",
-    "items": [
-     {
-      "t": "Alignment error",
-      "d": "e.g. +2.5°, enter as heading offset"
-     },
-     {
-      "t": "Deviation quality",
-      "d": "Very good / good / fair / poor. Recalibrate if fair or worse"
-     }
-    ]
-   }
-  ],
-  "caption": "Is your compass pointing straight?\n\nIf it's twisted against the boat's axis, every heading, true wind direction and current calculation is off.\n\nWith BoatSync: motor two full circles, the app removes the current and tells you the alignment error and how good your deviation is.\n\nSave this for your next calibration day.\n\n#sailing #compass #marineelectronics #sailingtips #yachting"
- },
- {
-  "id": "p08-log",
-  "when": "2026-12-24T18:00:00+00:00",
-  "type": "carousel",
-  "slides": [
-   {
-    "kicker": "Calibration · Log",
-    "title": "Is your log<br><span class=\"b\">telling the truth?</span>",
-    "sub": "Compare speed through water with speed over ground, without the current.",
-    "gfx": "log",
-    "gfxBottom": 120
-   },
-   {
-    "kicker": "How it works",
-    "title": "Reciprocal<br>courses.",
-    "items": [
-     {
-      "t": "Run a leg on a steady course",
-      "d": "Engine or sail, at least a few minutes"
-     },
-     {
-      "t": "Run the same leg back",
-      "d": "Current cancels out between both legs"
-     },
-     {
-      "t": "BoatSync averages both",
-      "d": "Correction factor plus scatter as quality"
-     }
-    ]
-   },
-   {
-    "kicker": "The result",
-    "title": "One factor<br>for your <span class=\"g\">plotter.</span>",
-    "sub": "Enter it as a percentage in your chartplotter or as a factor in your performance processor.",
-    "gfx": "bignum",
-    "gfxOpt": {
-     "v": "×1.053",
-     "l": "example from our demo sail"
-    },
-    "gfxBottom": 220
-   }
-  ],
-  "caption": "Is your log telling the truth?\n\nCompare boat speed through water with speed over ground on a leg and its reciprocal. The current cancels out, what's left is your log error.\n\nBoatSync finds the legs, removes the current and gives you a correction factor for your plotter.\n\nMerry Christmas from the boatsync crew\n\n#sailing #sailingtips #marineelectronics #sailboat #yachting"
- },
- {
-  "id": "p09-night",
-  "when": "2026-12-27T18:00:00+00:00",
-  "type": "image",
-  "slides": [
-   {
-    "night": true,
-    "kicker": "<span style=\"color:#ff3b30\">Night mode</span>",
-    "title": "Keep your<br><span style=\"color:#ff3b30\">night vision.</span>",
-    "sub": "All red, dimmed, and the screen stays on. Readable at the helm without blinding the crew.",
-    "gfx": "night",
-    "gfxBottom": 120
-   }
-  ],
-  "caption": "Night watch? BoatSync switches to red.\n\nAll red, dimmed, screen stays on. Your eyes stay adapted to the dark and the crew can sleep.\n\n#nightsailing #sailing #offshoresailing #sailinglife #yachting"
- },
- {
-  "id": "p10-battery",
-  "when": "2026-12-29T18:00:00+00:00",
-  "type": "carousel",
-  "slides": [
-   {
-    "kicker": "Coming soon",
-    "title": "Will your battery<br><span class=\"o\">last the night?</span>",
-    "sub": "Our battery app finds lithium batteries via Bluetooth and shows what really matters.",
-    "gfx": "battery",
-    "gfxBottom": 110
-   },
-   {
-    "kicker": "Down to the cell",
-    "title": "See every<br><span class=\"g\">single cell.</span>",
-    "sub": "One weak cell is enough to shut down the whole battery.",
-    "gfx": "cells",
-    "gfxBottom": 140
-   },
-   {
-    "kicker": "Any brand",
-    "title": "One app for<br>all batteries.",
-    "items": [
-     {
-      "t": "Detects 54 BMS protocols",
-      "d": "No need to know what's inside"
-     },
-     {
-      "t": "Sorted by boat",
-      "d": "Service, starter, windlass"
-     },
-     {
-      "t": "JBD, LiTime, Daly, JK",
-      "d": "First drivers, more to come"
-     }
-    ]
-   }
-  ],
-  "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
- },
- {
   "id": "p11-logbook",
-  "when": "2026-12-31T18:00:00+00:00",
+  "when": "2026-12-30T18:00:00+00:00",
   "type": "image",
   "slides": [
    {
