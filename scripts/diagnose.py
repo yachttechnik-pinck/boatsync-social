@@ -46,5 +46,7 @@ if fb:
     for g in d.get("granular_scopes", []) if isinstance(d, dict) else []:
         for tid in g.get("target_ids", []):
             print("Ziel", g.get("scope"), tid, "→", json.dumps(get(tid, fields="id,username,name"), ensure_ascii=False)[:300])
+    uid = os.environ.get("IG_USER_ID", "").strip()
+    print("IG_USER_ID:", ("→ " + json.dumps(get(uid, fields="id,username,media_count"), ensure_ascii=False)) if uid else "nicht gesetzt")
 else:
     print("me:", get("me", fields="user_id,username,account_type"))
