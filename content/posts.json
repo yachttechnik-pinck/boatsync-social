@@ -81,7 +81,7 @@
    {
     "kicker": "Battery health",
     "title": "How long will<br>it <span class=\"g\">really last?</span>",
-    "sub": "You paid a lot for lithium. The cycle count shows how much life is left, and it's usually more than you think.",
+    "sub": "Lithium batteries are built for thousands of cycles. See how many yours has actually used.",
     "gfx": "cycles",
     "gfxBottom": 130
    },

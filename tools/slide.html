@@ -135,10 +135,9 @@ jargon:()=>`<div style="background:#121a24;border-radius:30px;padding:30px 40px;
 cycles:()=>`<svg width="900" height="400"><rect width="900" height="400" rx="34" fill="#121a24"/>
  <text x="50" y="76" font-size="32" fill="#8a97a6" font-family="Inter" font-weight="600">Charge cycles</text>
  <text x="50" y="200" font-size="150" fill="#2fd39a" font-family="Barlow" font-weight="600">47</text>
- <text x="250" y="200" font-size="40" fill="#c4cfda" font-family="Barlow" font-weight="600">of 4,000+ rated</text>
- <rect x="50" y="240" width="800" height="26" rx="13" fill="#1c2733"/><rect x="50" y="240" width="${Math.max(14,800*47/4000)}" height="26" rx="13" fill="#2fd39a"/>
- <text x="50" y="330" font-size="34" fill="#fff" font-family="Inter" font-weight="700">State of health 99 %</text>
- <text x="50" y="372" font-size="26" fill="#8a97a6" font-family="Inter">Example values · rating per manufacturer spec</text></svg>`,
+ <text x="250" y="200" font-size="40" fill="#c4cfda" font-family="Barlow" font-weight="600">so far</text>
+  <text x="50" y="300" font-size="40" fill="#fff" font-family="Inter" font-weight="700">State of health 99 %</text>
+ <text x="50" y="372" font-size="26" fill="#8a97a6" font-family="Inter">Example values from the demo battery</text></svg>`,
 apps:()=>`<div style="display:flex;gap:30px">${[['BoatSync','Instruments · Log · Calibration','Coming soon','#2fd39a'],['Battery app','Lithium batteries via Bluetooth','Coming soon','#2fd39a']].map(x=>`<div style="background:#121a24;border-radius:34px;width:430px;padding:40px"><div style="font-size:26px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:${x[3]}">${x[2]}</div><div style="font-size:54px;font-weight:800;margin-top:14px">${x[0]}</div><div style="font-size:31px;color:#aab6c3;margin-top:12px;line-height:1.3">${x[1]}</div></div>`).join('')}</div>`,
 };
 window.renderSlide=function(s,idx,total){
