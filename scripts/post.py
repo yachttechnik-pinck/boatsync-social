@@ -21,8 +21,9 @@ SCHEDULE = os.path.join(ROOT, "schedule.json")
 POSTED = os.path.join(ROOT, "posted.json")
 DRY = os.environ.get("DRY_RUN") == "1"
 TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
-# Läufe starten :45, GitHub verzögert oft; bis 20 Min. vor Termin gilt ein Beitrag als fällig.
-EARLY = timedelta(minutes=20)
+# GitHub startet geplante Läufe oft bis zu 40 Min. zu spät. Darum läuft der Workflow alle 15 Min.;
+# ein Beitrag, der in den nächsten 55 Min. fällig ist, wird abgewartet und pünktlich gepostet.
+EARLY = timedelta(minutes=55)
 BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
 
 
@@ -122,6 +123,9 @@ def main():
         due = [p for p in schedule if p["id"] == only]
         if not due:
             raise SystemExit(f"Beitrag {only} nicht in schedule.json")
+        if only in posted and os.environ.get("FORCE") != "1":
+            log(f"{only} ist schon gepostet ({posted[only]['posted_at']}), nichts zu tun.")
+            return
     else:
         due = [p for p in schedule
                if p["id"] not in posted and datetime.fromisoformat(p["when"]) <= now + EARLY]
@@ -133,6 +137,11 @@ def main():
 
     post = due[0]  # höchstens ein Beitrag pro Lauf
     log(f"Fällig: {post['id']} ({post['type']}, {post['when']})")
+    wait = (datetime.fromisoformat(post["when"]) - datetime.now(timezone.utc)).total_seconds()
+    if not only and wait > 0 and not DRY:
+        log(f"Warte {int(wait // 60)} Min. bis zum Termin")
+        time.sleep(wait)
+        now = datetime.now(timezone.utc)
     missing = [m for m in post["media"] if not reachable(f"{BASE}/{m}")]
     if missing:
         log(f"Medien noch nicht erreichbar, nächster Lauf versucht es erneut: {missing}")
