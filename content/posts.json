@@ -9,7 +9,7 @@
     "title": "Software<br>for <span class=\"g\">sailors</span>.",
     "sub": "We build apps that turn what your boat measures into numbers you can trust.",
     "gfx": "boat",
-    "gfxBottom": 50
+    "gfxBottom": 30
    },
    {
     "kicker": "What we build",
@@ -290,7 +290,7 @@
   "type": "carousel",
   "slides": [
    {
-    "kicker": "In development",
+    "kicker": "Coming soon",
     "title": "Will your battery<br><span class=\"o\">last the night?</span>",
     "sub": "Our battery app finds lithium batteries via Bluetooth and shows what really matters.",
     "gfx": "battery",
