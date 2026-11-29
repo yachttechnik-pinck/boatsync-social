@@ -107,6 +107,56 @@
     "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nAnd the number almost nobody shows you: charge cycles. Most owners are surprised how few they have actually used, and how much life their battery still has.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
   },
   {
+    "id": "p14-why-we-build",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Why we build this",
+        "title": "Sailing software<br>still looks like <span class=\"r\">2007.</span>",
+        "sub": "Powerful and deep, but made for race teams with an engineer on board. Not for the rest of us.",
+        "gfx": "jargon",
+        "gfxBottom": 150
+      },
+      {
+        "kicker": "What changed",
+        "title": "The tools<br><span class=\"g\">got better.</span>",
+        "items": [
+          {
+            "t": "Sailors first",
+            "d": "We know the boat, the instruments and the frustration"
+          },
+          {
+            "t": "Modern AI tools",
+            "d": "A small team can now build in months what took years"
+          },
+          {
+            "t": "Tested on Thea",
+            "d": "Every feature proven on a real boat first"
+          }
+        ]
+      },
+      {
+        "kicker": "Our rule",
+        "title": "Clear,<br><span class=\"g\">not cryptic.</span>",
+        "sub": "Plain words, big numbers, guided steps. If it needs a manual, it isn't finished.",
+        "gfx": "tiles",
+        "gfxOpt": {
+          "n": 6
+        },
+        "gfxBottom": 130
+      },
+      {
+        "kicker": "The goal",
+        "title": "More fun.<br><span class=\"g\">More speed.</span>",
+        "sub": "Technology should make sailing better, not more complicated.",
+        "gfx": "apps",
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "A sailing friend put it well: most sailing software looks like it was built for an America's Cup campaign in 2007.\n\nPowerful, deep, and made for race teams with an engineer on board. For everyone else it stays cryptic, so the features never get used.\n\nThat's why we started BoatSync. We are sailors first. Modern tools, including AI, now let a small team build in months what used to take years. We use that to make marine technology clear and easy:\n\n• Plain words instead of jargon\n• Big, readable numbers\n• Guided steps instead of manuals\n• Every feature tested on our own boat first\n\nThe goal is simple: more fun and more performance on the water.\n\nComing soon to the App Store.\n\n#sailing #sailboat #sailingtech #marineelectronics #yachting",
+    "when": "2026-12-02T18:00:00+00:00"
+  },
+  {
     "id": "p05-twa-wrong",
     "type": "carousel",
     "slides": [
@@ -165,11 +215,11 @@
       }
     ],
     "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash from the sails or the TWA table.\n\nSwipe to see what it looks like before and after calibration.\n\nWith BoatSync:\n1. Record a normal day of sailing\n2. The app analyses every tack\n3. Enter one correction value in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting",
-    "when": "2026-12-02T18:00:00+00:00"
+    "when": "2026-12-06T18:00:00+00:00"
   },
   {
     "id": "p07-compass",
-    "when": "2026-12-06T18:00:00+00:00",
+    "when": "2026-12-09T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -245,7 +295,7 @@
   },
   {
     "id": "p06-thea",
-    "when": "2026-12-09T18:00:00+00:00",
+    "when": "2026-12-13T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -289,14 +339,14 @@
   },
   {
     "id": "p13-reel-twa",
-    "when": "2026-12-13T18:00:00+00:00",
+    "when": "2026-12-16T18:00:00+00:00",
     "type": "reel",
     "video": "reel-01-twa-wrong-EN.mp4",
     "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
   },
   {
     "id": "p08-log",
-    "when": "2026-12-16T18:00:00+00:00",
+    "when": "2026-12-20T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -340,7 +390,7 @@
   },
   {
     "id": "p02-boatsync",
-    "when": "2026-12-20T18:00:00+00:00",
+    "when": "2026-12-23T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -402,7 +452,7 @@
   },
   {
     "id": "p09-night",
-    "when": "2026-12-23T18:00:00+00:00",
+    "when": "2026-12-27T18:00:00+00:00",
     "type": "image",
     "slides": [
       {
@@ -418,7 +468,7 @@
   },
   {
     "id": "p04-why-calibrate",
-    "when": "2026-12-27T18:00:00+00:00",
+    "when": "2026-12-30T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -472,7 +522,7 @@
   },
   {
     "id": "p11-logbook",
-    "when": "2026-12-30T18:00:00+00:00",
+    "when": "2027-01-03T18:00:00+00:00",
     "type": "image",
     "slides": [
       {
@@ -487,7 +537,7 @@
   },
   {
     "id": "p12-next",
-    "when": "2027-01-03T18:00:00+00:00",
+    "when": "2027-01-06T18:00:00+00:00",
     "type": "image",
     "slides": [
       {
