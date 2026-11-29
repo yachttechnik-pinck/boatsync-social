@@ -8,7 +8,7 @@ Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 | So 29.11. 19:00 | p10-battery | Karussell (3) | Will your battery last the night? |
 | Mi 02.12. 19:00 | p03-privacy | Bild | Your data stays on your phone. |
 | So 06.12. 19:00 | p05-reel-twa | Reel | Reel: TWA is wrong |
-| Di 08.12. 19:00 | p01-intro | Karussell (3) | Software for sailors. |
+| So 29.11. 13:45 (gepostet) | p01-intro | Karussell (3) | Software for sailors. |
 | Mi 09.12. 19:00 | p07-compass | Karussell (3) | Is your compass pointing straight? |
 | So 13.12. 19:00 | p06-thea | Bild | Meet Thea. |
 | Mi 16.12. 19:00 | p08-log | Karussell (3) | Is your log telling the truth? |
