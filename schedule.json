@@ -25,7 +25,7 @@
   },
   {
     "id": "p14-why-we-build",
-    "when": "2026-12-02T18:00:00+00:00",
+    "when": "2026-12-01T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p14-why-we-build/1.jpg",
@@ -37,7 +37,7 @@
   },
   {
     "id": "p05-twa-wrong",
-    "when": "2026-12-06T18:00:00+00:00",
+    "when": "2026-12-03T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p05-twa-wrong/1.jpg",
@@ -50,7 +50,7 @@
   },
   {
     "id": "p07-compass",
-    "when": "2026-12-09T18:00:00+00:00",
+    "when": "2026-12-06T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p07-compass/1.jpg",
@@ -72,7 +72,7 @@
   },
   {
     "id": "p06-thea",
-    "when": "2026-12-13T18:00:00+00:00",
+    "when": "2026-12-08T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p06-thea/1.jpg",
@@ -83,7 +83,7 @@
   },
   {
     "id": "p13-reel-twa",
-    "when": "2026-12-16T18:00:00+00:00",
+    "when": "2026-12-10T18:00:00+00:00",
     "type": "reel",
     "media": [
       "m/p13-reel-twa/reel-01-twa-wrong-EN.mp4"
@@ -92,7 +92,7 @@
   },
   {
     "id": "p08-log",
-    "when": "2026-12-20T18:00:00+00:00",
+    "when": "2026-12-13T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p08-log/1.jpg",
@@ -103,7 +103,7 @@
   },
   {
     "id": "p02-boatsync",
-    "when": "2026-12-23T18:00:00+00:00",
+    "when": "2026-12-15T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p02-boatsync/1.jpg",
@@ -116,7 +116,7 @@
   },
   {
     "id": "p09-night",
-    "when": "2026-12-27T18:00:00+00:00",
+    "when": "2026-12-17T18:00:00+00:00",
     "type": "image",
     "media": [
       "m/p09-night/1.jpg"
@@ -125,7 +125,7 @@
   },
   {
     "id": "p04-why-calibrate",
-    "when": "2026-12-30T18:00:00+00:00",
+    "when": "2026-12-20T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p04-why-calibrate/1.jpg",
@@ -136,7 +136,7 @@
   },
   {
     "id": "p11-logbook",
-    "when": "2027-01-03T18:00:00+00:00",
+    "when": "2026-12-22T18:00:00+00:00",
     "type": "image",
     "media": [
       "m/p11-logbook/1.jpg"
@@ -145,7 +145,7 @@
   },
   {
     "id": "p12-next",
-    "when": "2027-01-06T18:00:00+00:00",
+    "when": "2026-12-24T18:00:00+00:00",
     "type": "image",
     "media": [
       "m/p12-next/1.jpg"
