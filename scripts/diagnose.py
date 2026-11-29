@@ -26,12 +26,25 @@ def ts(x):
 
 print("Token-Art:", "Facebook/Unified (EAA…)" if fb else "Instagram-Login (IG…)")
 if fb:
-    d = get("debug_token", input_token=tok).get("data", {})
-    print("Gültig:", d.get("is_valid"), "| läuft ab:", ts(d.get("expires_at")), "| Datenzugriff bis:", ts(d.get("data_access_expires_at")))
-    print("Typ:", d.get("type"), "| Berechtigungen:", ", ".join(d.get("scopes", [])))
-    for g in d.get("granular_scopes", []):
-        print("  ", g.get("scope"), "→ IDs:", ", ".join(g.get("target_ids", [])))
+    app_id, sec = os.environ.get("META_APP_ID"), os.environ.get("META_APP_SECRET")
+    at = f"{app_id}|{sec}" if app_id and sec else tok
+    q = {"input_token": tok, "access_token": at}
+    try:
+        with urllib.request.urlopen(f"{base}/debug_token?" + urllib.parse.urlencode(q), timeout=60) as r:
+            d = json.load(r).get("data", {})
+    except urllib.error.HTTPError as e:
+        d = {"FEHLER": e.read().decode(errors="replace")[:300]}
+    print("debug_token:", {k: v for k, v in d.items() if k not in ("app_id",)} if "FEHLER" not in d else d)
+    if "expires_at" in d:
+        print("läuft ab:", ts(d.get("expires_at")), "| Datenzugriff bis:", ts(d.get("data_access_expires_at")))
     print("me:", get("me", fields="id,name"))
-    print("Seiten:", json.dumps(get("me/accounts", fields="name,instagram_business_account{id,username}"), ensure_ascii=False))
+    for path, f in [("me/accounts", "name,instagram_business_account{id,username}"),
+                    ("me/businesses", "id,name"),
+                    ("me/instagram_accounts", "id,username"),
+                    ("me", "instagram_business_account{id,username}")]:
+        print(path, "→", json.dumps(get(path, fields=f), ensure_ascii=False)[:500])
+    for g in d.get("granular_scopes", []) if isinstance(d, dict) else []:
+        for tid in g.get("target_ids", []):
+            print("Ziel", g.get("scope"), tid, "→", json.dumps(get(tid, fields="id,username,name"), ensure_ascii=False)[:300])
 else:
     print("me:", get("me", fields="user_id,username,account_type"))
