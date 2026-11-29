@@ -105,10 +105,29 @@ boat:()=>{
  <path d="M60,${HB} L60,${HB-82} L250,${HB-88} L450,${HB-89} L560,${HB-80} L700,${HB}" stroke="${L}" stroke-width="2.4"/>
  <path d="M60,${HB-74} L250,${HB-81} L450,${HB-82} L560,${HB-68} L692,${HB-2}" stroke="${L}" stroke-width="1.4"/>
  <path d="M70,${HB-58} L250,${HB-68} L450,${HB-68} L560,${HB-54} L700,${HB}" stroke="${D}" stroke-width="1.8"/>
- ${sec}
+ <line x1="${C}" y1="${W-100}" x2="${C}" y2="${W+40}" stroke="${T}" stroke-width="1.5" stroke-dasharray="4 5"/>
+ <g transform="rotate(15 ${C} ${W})">${sec}<line x1="${C}" y1="${W-100}" x2="${C}" y2="${W+40}" stroke="#2fd39a" stroke-width="1.5" stroke-dasharray="4 5"/></g>
+ <path d="M${C},${W-92} A92,92 0 0 1 ${C+92*Math.sin(Math.PI/12)},${W-92*Math.cos(Math.PI/12)}" stroke="#2fd39a" stroke-width="2"/>
+ <text x="${C+34}" y="${W-104}" fill="#2fd39a" stroke="none" font-weight="700">HEEL 15°</text>
  <line x1="230" y1="${W}" x2="530" y2="${W}" stroke="${D}" stroke-width="1.6" stroke-dasharray="8 5"/>
+
+ <line x1="410" y1="108" x2="410" y2="70" stroke="${L}" stroke-width="3"/><line x1="410" y1="56" x2="410" y2="30" stroke="${L}" stroke-width="3"/>
+ <path d="M398,74 L422,66 M398,60 L422,52" stroke="${L}" stroke-width="1.6"/>
+ <path d="M410,30 L438,26" stroke="${L}" stroke-width="2"/>
+ <g stroke="#2fd39a" stroke-width="1.4">
+  <line x1="84" y1="104" x2="92" y2="66"/><line x1="131" y1="160" x2="160" y2="252"/><line x1="290" y1="168" x2="236" y2="210"/>
+  <line x1="340" y1="168" x2="300" y2="240"/><line x1="470" y1="132" x2="520" y2="215"/><line x1="440" y1="26" x2="462" y2="26"/>
+ </g>
+ <g fill="#2fd39a" stroke="#0a0f16" stroke-width="3">
+  <circle cx="84" cy="104" r="7"/><circle cx="131" cy="160" r="7"/><circle cx="290" cy="168" r="7"/><circle cx="340" cy="168" r="7"/>
+  <rect x="463" y="125" width="14" height="14" rx="3"/><circle cx="440" cy="26" r="7"/>
+ </g>
+ <g fill="#2fd39a" stroke="none" font-weight="700" font-size="17">
+  <text x="98" y="62">GPS · SOG COG</text><text x="166" y="266">RUDDER</text><text x="150" y="226">DEPTH</text>
+  <text x="250" y="258">LOG · BSP</text><text x="526" y="230">COMPASS · HDG</text><text x="470" y="32">WIND · AWA AWS</text>
+ </g>
  <g fill="#5d6b7a" stroke="none"><text x="40" y="40">PROFILE</text><text x="40" y="312">HALF-BREADTH</text><text x="40" y="500">BODY PLAN</text><text x="250" y="680" text-anchor="middle">AFT</text><text x="510" y="680" text-anchor="middle">FWD</text>
- <text x="720" y="40" text-anchor="end">TP52 · LINES · LOA 15.85 · B 4.45 · T 3.50 m</text></g></svg>`},
+ <text x="720" y="312" text-anchor="end">TP52 · LOA 15.85 · B 4.45 · T 3.50 m</text></g></svg>`},
 csv:()=>`<table class="csv"><tr><td>time_utc</td><td>bsp</td><td>tws</td><td>twa</td><td>twa_corr</td></tr>${[['14:01:05','6.42','12.1','44.8','42.3'],['14:01:06','6.45','12.3','45.1','42.6'],['14:01:07','6.47','12.0','45.0','42.5'],['14:01:08','6.44','11.8','44.6','42.1']].map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')}</table>`,
 zeros:()=>`<div style="display:flex;gap:40px">${[['0','accounts'],['0','tracking'],['0','ads']].map(x=>`<div style="background:#121a24;border-radius:34px;width:270px;padding:30px 0;text-align:center"><div class="num g" style="font-size:200px;line-height:1">${x[0]}</div><div style="font-size:36px;font-weight:700;color:#c4cfda">${x[1]}</div></div>`).join('')}</div>`,
 bignum:(o={})=>`<div style="text-align:center"><div class="num g" style="font-size:300px;line-height:1">${o.v}</div><div style="font-size:36px;color:#8a97a6;font-weight:600">${o.l}</div></div>`,
