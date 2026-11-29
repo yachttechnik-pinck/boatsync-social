@@ -18,9 +18,10 @@
     "media": [
       "m/p10-battery/1.jpg",
       "m/p10-battery/2.jpg",
-      "m/p10-battery/3.jpg"
+      "m/p10-battery/3.jpg",
+      "m/p10-battery/4.jpg"
     ],
-    "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
+    "caption": "Will your battery last the night?\n\nWe're building an app that finds lithium batteries via Bluetooth, detects the BMS protocol on its own and shows state of charge, time remaining, current and every single cell.\n\nAnd the number almost nobody shows you: charge cycles. Most owners are surprised how few they have actually used, and how much life their battery still has.\n\nOne app for all your batteries, sorted by boat.\n\nWhich battery brand do you have on board?\n\n#lifepo4 #boatlife #sailing #vanlife #offgrid"
   },
   {
     "id": "p03-privacy",
