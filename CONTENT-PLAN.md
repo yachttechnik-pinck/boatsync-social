@@ -9,7 +9,7 @@ Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 | So 29.11. 13:45 (gepostet) | p01-intro | Karussell (3) | Software for sailors. |
 | So 29.11. 16:02 (gepostet) | p02a-calibration-simple | Karussell (4) | Calibration is cryptic. |
 | So 29.11. 18:59 (gepostet) | p10-battery | Karussell (4) | Will your battery last the night? |
-| Di 01.12. 19:00 | p14-why-we-build | Karussell (4) | Sailing software still looks like 2007. |
+| Di 01.12. 22:11 (gepostet) | p14-why-we-build | Karussell (4) | Sailing software still looks like 2007. |
 | Do 03.12. 19:00 | p05-twa-wrong | Karussell (5) | Wind shifts after every tack? It doesn't. |
 | So 06.12. 19:00 | p07-compass | Karussell (3) | Is your compass pointing straight? |
 | Di 08.12. 19:00 | p06-thea | Karussell (3) | Our lab floats. |
