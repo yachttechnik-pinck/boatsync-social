@@ -1,0 +1,32 @@
+name: App-Status abrufen
+
+# Holt Status und TestFlight-Zahlen aller Apps aus App Store Connect.
+# Repo ist oeffentlich: Ergebnis nur als Lauf-Datei (1 Tag), nichts wird committet.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q "pyjwt[crypto]==2.*"
+      - name: App Store Connect abfragen
+        env:
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          OUT_DIR: ${{ runner.temp }}/app-status
+        run: python3 scripts/fetch_asc.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-status
+          path: ${{ runner.temp }}/app-status/latest.json
+          retention-days: 1
