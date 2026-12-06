@@ -94,6 +94,21 @@ def publish(user_id, post):
     return call("POST", f"{user_id}/media_publish", creation_id=c)["id"]
 
 
+def already_posted_remote(pid):
+    """Prüft posted.json auf GitHub (aktueller Stand), damit parallele Läufe nicht doppelt posten."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        return False
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/contents/posted.json",
+                                     headers={"Accept": "application/vnd.github.raw"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return pid in json.load(r)
+    except Exception as e:
+        log(f"Hinweis: posted.json auf GitHub nicht lesbar ({e})")
+        return False
+
+
 def resolve_user():
     """Liefert die Instagram-Konto-ID. Reihenfolge: Secret IG_USER_ID, dann automatisch."""
     uid = os.environ.get("IG_USER_ID", "").strip()
@@ -142,6 +157,9 @@ def main():
         log(f"Warte {int(wait // 60)} Min. bis zum Termin")
         time.sleep(wait)
         now = datetime.now(timezone.utc)
+    if already_posted_remote(post["id"]):
+        log(f"{post['id']} wurde inzwischen von einem anderen Lauf gepostet, nichts zu tun.")
+        return
     missing = [m for m in post["media"] if not reachable(f"{BASE}/{m}")]
     if missing:
         log(f"Medien noch nicht erreichbar, nächster Lauf versucht es erneut: {missing}")
