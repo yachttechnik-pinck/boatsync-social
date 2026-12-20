@@ -17,6 +17,6 @@ Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 | So 13.12. 19:24 (gepostet) | p08-log | Karussell (3) | Is your log telling the truth? |
 | Di 15.12. 19:24 (gepostet) | p02-boatsync | Karussell (5) | Your instruments, clear on your iPhone. |
 | Do 17.12. 19:24 (gepostet) | p09-night | Bild | Keep your night vision. |
-| So 20.12. 19:00 | p04-why-calibrate | Karussell (3) | Wrong in, wrong out. |
+| So 20.12. 19:00 (gepostet) | p04-why-calibrate | Karussell (3) | Wrong in, wrong out. |
 | Di 22.12. 19:00 | p11-logbook | Bild | Your season in data. |
 | Do 24.12. 19:00 | p12-next | Bild | What should we build next? |
