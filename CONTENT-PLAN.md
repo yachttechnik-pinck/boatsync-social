@@ -24,5 +24,6 @@ Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 | Di 29.12. 19:00 | p16-polar | Karussell (4) | Your boat's real polar. |
 | Do 31.12. 19:00 | p17-reel-battery | Reel | Reel: Battery Monitor on the App Store |
 | So 03.01. 19:00 | p18-autopilot | Karussell (3) | Is your pilot snaking? |
-| Di 05.01. 19:00 | p19-battery-winter | Karussell (3) | Winter layup? Don't store it full. |
+| Di 05.01. 19:00 | p21-battery-cycles | Karussell (4) | How many cycles has your battery done? |
 | Do 07.01. 19:00 | p20-reel-polar | Reel | Reel: Your boat's real polar |
+| So 10.01. 19:00 | p19-battery-winter | Karussell (3) | Winter layup? Don't store it full. |

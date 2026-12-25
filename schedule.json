@@ -198,7 +198,7 @@
   },
   {
     "id": "p19-battery-winter",
-    "when": "2027-01-05T18:00:00+00:00",
+    "when": "2027-01-10T18:00:00+00:00",
     "type": "carousel",
     "media": [
       "m/p19-battery-winter/1.jpg",
@@ -215,5 +215,17 @@
       "m/p20-reel-polar/reel-03-polar.mp4"
     ],
     "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p21-battery-cycles",
+    "when": "2027-01-05T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p21-battery-cycles/1.jpg",
+      "m/p21-battery-cycles/2.jpg",
+      "m/p21-battery-cycles/3.jpg",
+      "m/p21-battery-cycles/4.jpg"
+    ],
+    "caption": "How many charge cycles has your battery done?\n\nYour BMS has been counting since day one. Most owners have never seen the number.\n\n• Most BMS count one cycle per full capacity used: two half discharges are one cycle\n• Typical LiFePO4 batteries are rated for 3,000 to 6,000 cycles to 80 % capacity\n• State of health shows how much of the original capacity is left\n\nWorth checking before you buy a used boat or battery, and good news for most owners: the number is usually low.\n\nBattery Monitor reads cycles and state of health via Bluetooth. On the App Store, link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
   }
 ]

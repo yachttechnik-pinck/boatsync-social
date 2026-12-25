@@ -732,7 +732,7 @@
   },
   {
     "id": "p19-battery-winter",
-    "when": "2027-01-05T18:00:00+00:00",
+    "when": "2027-01-10T18:00:00+00:00",
     "type": "carousel",
     "slides": [
       {
@@ -781,5 +781,66 @@
     "from": "p16-polar",
     "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting",
     "topic": "Reel: Your boat's real polar"
+  },
+  {
+    "id": "p21-battery-cycles",
+    "when": "2027-01-05T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Battery Monitor",
+        "title": "How many cycles<br>has your battery <span class=\"g\">done?</span>",
+        "sub": "Your BMS has been counting since day one. Most owners have never seen the number.",
+        "gfx": "cycles",
+        "gfxBottom": 130
+      },
+      {
+        "kicker": "What counts",
+        "title": "One cycle,<br><span class=\"g\">explained.</span>",
+        "items": [
+          {
+            "t": "One full capacity used",
+            "d": "Two half discharges usually count as one cycle"
+          },
+          {
+            "t": "Lithium lasts long",
+            "d": "Typical LiFePO4: 3,000 to 6,000 cycles"
+          },
+          {
+            "t": "Health in percent",
+            "d": "How much of the original capacity is left"
+          }
+        ]
+      },
+      {
+        "kicker": "Why it matters",
+        "title": "Good to know<br><span class=\"g\">before you trust it.</span>",
+        "items": [
+          {
+            "t": "Buying a used boat?",
+            "d": "Check the cycles, not just the charge"
+          },
+          {
+            "t": "Warranty",
+            "d": "Many are limited by years and cycles"
+          },
+          {
+            "t": "Peace of mind",
+            "d": "A low number means a long life ahead"
+          }
+        ]
+      },
+      {
+        "kicker": "Read it now",
+        "title": "Your cycles,<br><span class=\"g\">on your iPhone.</span>",
+        "sub": "Battery Monitor reads cycles and state of health via Bluetooth. Link in bio.",
+        "gfx": "apps",
+        "gfxOpt": {
+          "live": true
+        },
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "How many charge cycles has your battery done?\n\nYour BMS has been counting since day one. Most owners have never seen the number.\n\n• Most BMS count one cycle per full capacity used: two half discharges are one cycle\n• Typical LiFePO4 batteries are rated for 3,000 to 6,000 cycles to 80 % capacity\n• State of health shows how much of the original capacity is left\n\nWorth checking before you buy a used boat or battery, and good news for most owners: the number is usually low.\n\nBattery Monitor reads cycles and state of health via Bluetooth. On the App Store, link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
   }
 ]
