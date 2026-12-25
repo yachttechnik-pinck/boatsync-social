@@ -564,5 +564,219 @@
       }
     ],
     "caption": "Your turn: what should we build next?\n\nA: Polars & target speeds\nB: Anchor watch\nC: Engine & tank monitoring\nD: Something else? Tell us!\n\nVote in the comments.\n\n#sailing #boatlife #sailinglife #sailboat #yachting"
+  },
+  {
+    "id": "p15-battery-launch",
+    "when": "2026-12-27T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Now available",
+        "title": "Battery Monitor<br>is <span class=\"g\">on the App Store.</span>",
+        "sub": "Your lithium batteries on your iPhone. Via Bluetooth, no cloud, no account.",
+        "gfx": "battery",
+        "gfxBottom": 110
+      },
+      {
+        "kicker": "What it reads",
+        "title": "Works with<br><span class=\"g\">many batteries.</span>",
+        "items": [
+          {
+            "t": "JBD, Daly, JK BMS, LiTime and more",
+            "d": "Recognised automatically"
+          },
+          {
+            "t": "Victron",
+            "d": "SmartShunt, BMV, Lynx Smart BMS, MultiPlus"
+          },
+          {
+            "t": "Several batteries",
+            "d": "Sorted by boat or vehicle"
+          }
+        ]
+      },
+      {
+        "kicker": "In detail",
+        "title": "Every cell,<br><span class=\"g\">every cycle.</span>",
+        "sub": "Cell voltages, temperatures, charge cycles and a 7-day history with charge events.",
+        "gfx": "cells",
+        "gfxBottom": 140
+      },
+      {
+        "kicker": "Download",
+        "title": "Search for<br><span class=\"g\">Battery Monitor boatsync.</span>",
+        "sub": "Read-only: the app never changes anything on your battery.",
+        "gfx": "apps",
+        "gfxOpt": {
+          "live": true
+        },
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "Our first app is live: Battery Monitor is now on the App Store.\n\nIt shows state of charge, current, voltage and remaining time of your lithium batteries, on board or in the camper. Directly via Bluetooth, no cloud, no account.\n\n• Recognises many batteries automatically: JBD, LiTime, Power Queen, Daly, JK BMS and more\n• Victron SmartShunt, BMV, Lynx Smart BMS and MultiPlus via Instant Readout\n• Cell voltages, temperatures, charge cycles\n• History up to 7 days with charge events\n• Red night mode for night passages\n\nRead-only: the app never changes anything on your devices.\n\nSearch for \"Battery Monitor boatsync\" on the App Store. Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
+  },
+  {
+    "id": "p16-polar",
+    "when": "2026-12-29T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Polars",
+        "title": "Your boat's<br><span class=\"g\">real polar.</span>",
+        "sub": "Not the designer's numbers. What your boat actually does, built from your own sailing days.",
+        "gfx": "polar",
+        "gfxBottom": 40
+      },
+      {
+        "kicker": "How it works",
+        "title": "Just go<br><span class=\"g\">sailing.</span>",
+        "items": [
+          {
+            "t": "Every sailing day counts",
+            "d": "Switch single days in or out"
+          },
+          {
+            "t": "Calibrated data only",
+            "d": "Boat speed and true wind corrected first"
+          },
+          {
+            "t": "Gets better every trip",
+            "d": "Save versions and compare what changed"
+          }
+        ]
+      },
+      {
+        "kicker": "Use it",
+        "title": "On deck and<br><span class=\"g\">on the plotter.</span>",
+        "items": [
+          {
+            "t": "Live target speed",
+            "d": "\"92 % reached\" for the wind right now"
+          },
+          {
+            "t": "Export as .pol",
+            "d": "For Expedition, qtVlm, OpenCPN"
+          },
+          {
+            "t": "Import and edit",
+            "d": "Start from an existing polar, adjust by hand"
+          }
+        ]
+      },
+      {
+        "kicker": "BoatSync",
+        "title": "Coming soon<br>to the <span class=\"g\">App Store.</span>",
+        "sub": "Follow for more from our test boat Thea.",
+        "gfx": "apps",
+        "gfxOpt": {
+          "live": true
+        },
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "Do you know your boat's real polar?\n\nMost polars come from the designer or a VPP. BoatSync builds yours from your own sailing days: every day you record adds data, and the polar gets better with every trip.\n\n• Built from calibrated boat speed and true wind\n• Switch single days in or out, save versions, compare changes\n• Live target speed: see how close you are, right now\n• Export as .pol for Expedition, qtVlm or OpenCPN\n• Import an existing polar and edit it by hand\n\nBoatSync is coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p17-reel-battery",
+    "when": "2026-12-31T18:00:00+00:00",
+    "type": "reel",
+    "video": "reel-02-battery-launch.mp4",
+    "from": "p15-battery-launch",
+    "caption": "Battery Monitor is on the App Store.\n\nYour lithium batteries on your iPhone: charge, current, cells, cycles. Via Bluetooth, no cloud, no account.\n\nSearch for \"Battery Monitor boatsync\". Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
+  },
+  {
+    "id": "p18-autopilot",
+    "when": "2027-01-03T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Autopilot",
+        "title": "Is your pilot<br><span class=\"r\">snaking?</span>",
+        "sub": "S-curves behind the boat cost speed, power and patience. Usually it's the settings.",
+        "gfx": "course",
+        "gfxBottom": 140
+      },
+      {
+        "kicker": "What BoatSync checks",
+        "title": "Your pilot,<br><span class=\"g\">measured.</span>",
+        "items": [
+          {
+            "t": "Straight runs",
+            "d": "Yaw, S-curves, nervous or lazy steering"
+          },
+          {
+            "t": "Course changes",
+            "d": "Overshoot, settling time, creeping"
+          },
+          {
+            "t": "Rudder",
+            "d": "Work, constant offset, trim"
+          }
+        ]
+      },
+      {
+        "kicker": "The result",
+        "title": "One clear<br><span class=\"g\">recommendation.</span>",
+        "sub": "Lower rudder gain, raise counter rudder: per speed range, from your own data.",
+        "gfx": "course",
+        "gfxOpt": {
+          "cor": true,
+          "label": "Same course, adjusted settings"
+        },
+        "gfxBottom": 140
+      }
+    ],
+    "caption": "Is your autopilot snaking?\n\nS-curves, nervous rudder work or a pilot that never quite reaches the new course. Most of the time it's the settings, not the pilot.\n\nBoatSync analyses a normal day on autopilot:\n\n• Straight runs: yaw, S-curves, nervous or lazy steering\n• Course changes: overshoot, settling time, creeping\n• Rudder: how hard it works, constant offset\n\nThen you get one clear recommendation per speed range, such as lower rudder gain or more counter rudder.\n\nBoatSync is coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p19-battery-winter",
+    "when": "2027-01-05T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Battery Monitor",
+        "title": "Winter layup?<br>Don't store it <span class=\"r\">full.</span>",
+        "sub": "Lithium batteries age fastest when they sit at 100 %. Half full is the sweet spot.",
+        "gfx": "battery",
+        "gfxBottom": 110
+      },
+      {
+        "kicker": "Before you leave the boat",
+        "title": "Three things<br><span class=\"g\">for the winter.</span>",
+        "items": [
+          {
+            "t": "Store at 40 to 60 %",
+            "d": "Not full, not empty"
+          },
+          {
+            "t": "Cut the standby loads",
+            "d": "Main switch off, BMS in sleep mode if it has one"
+          },
+          {
+            "t": "No charging below 0 °C",
+            "d": "Unless your battery has a heater"
+          }
+        ]
+      },
+      {
+        "kicker": "Battery Monitor",
+        "title": "Check the cells<br><span class=\"g\">before you sail.</span>",
+        "sub": "Battery Monitor shows cell balance, temperatures and cycles on your iPhone. Now on the App Store.",
+        "gfx": "apps",
+        "gfxOpt": {
+          "live": true
+        },
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "Laying up for the winter? Don't leave your lithium bank at 100 %.\n\nLiFePO4 batteries age fastest when stored full. Before you leave the boat:\n\n• Charge or discharge to 40 to 60 %\n• Switch off standby loads, put the BMS to sleep if it can\n• Don't charge below 0 °C unless the battery has a heater\n\nIn spring, check cell balance before the first trip.\n\nBattery Monitor shows all of this on your iPhone via Bluetooth. Now on the App Store.\n\n#sailing #lifepo4 #boatlife #sailboat #yachting"
+  },
+  {
+    "id": "p20-reel-polar",
+    "when": "2027-01-07T18:00:00+00:00",
+    "type": "reel",
+    "video": "reel-03-polar.mp4",
+    "from": "p16-polar",
+    "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
   }
 ]

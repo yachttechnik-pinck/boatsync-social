@@ -151,5 +151,69 @@
       "m/p12-next/1.jpg"
     ],
     "caption": "Your turn: what should we build next?\n\nA: Polars & target speeds\nB: Anchor watch\nC: Engine & tank monitoring\nD: Something else? Tell us!\n\nVote in the comments.\n\n#sailing #boatlife #sailinglife #sailboat #yachting"
+  },
+  {
+    "id": "p15-battery-launch",
+    "when": "2026-12-27T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p15-battery-launch/1.jpg",
+      "m/p15-battery-launch/2.jpg",
+      "m/p15-battery-launch/3.jpg",
+      "m/p15-battery-launch/4.jpg"
+    ],
+    "caption": "Our first app is live: Battery Monitor is now on the App Store.\n\nIt shows state of charge, current, voltage and remaining time of your lithium batteries, on board or in the camper. Directly via Bluetooth, no cloud, no account.\n\n• Recognises many batteries automatically: JBD, LiTime, Power Queen, Daly, JK BMS and more\n• Victron SmartShunt, BMV, Lynx Smart BMS and MultiPlus via Instant Readout\n• Cell voltages, temperatures, charge cycles\n• History up to 7 days with charge events\n• Red night mode for night passages\n\nRead-only: the app never changes anything on your devices.\n\nSearch for \"Battery Monitor boatsync\" on the App Store. Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
+  },
+  {
+    "id": "p16-polar",
+    "when": "2026-12-29T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p16-polar/1.jpg",
+      "m/p16-polar/2.jpg",
+      "m/p16-polar/3.jpg",
+      "m/p16-polar/4.jpg"
+    ],
+    "caption": "Do you know your boat's real polar?\n\nMost polars come from the designer or a VPP. BoatSync builds yours from your own sailing days: every day you record adds data, and the polar gets better with every trip.\n\n• Built from calibrated boat speed and true wind\n• Switch single days in or out, save versions, compare changes\n• Live target speed: see how close you are, right now\n• Export as .pol for Expedition, qtVlm or OpenCPN\n• Import an existing polar and edit it by hand\n\nBoatSync is coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p17-reel-battery",
+    "when": "2026-12-31T18:00:00+00:00",
+    "type": "reel",
+    "media": [
+      "m/p17-reel-battery/reel-02-battery-launch.mp4"
+    ],
+    "caption": "Battery Monitor is on the App Store.\n\nYour lithium batteries on your iPhone: charge, current, cells, cycles. Via Bluetooth, no cloud, no account.\n\nSearch for \"Battery Monitor boatsync\". Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
+  },
+  {
+    "id": "p18-autopilot",
+    "when": "2027-01-03T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p18-autopilot/1.jpg",
+      "m/p18-autopilot/2.jpg",
+      "m/p18-autopilot/3.jpg"
+    ],
+    "caption": "Is your autopilot snaking?\n\nS-curves, nervous rudder work or a pilot that never quite reaches the new course. Most of the time it's the settings, not the pilot.\n\nBoatSync analyses a normal day on autopilot:\n\n• Straight runs: yaw, S-curves, nervous or lazy steering\n• Course changes: overshoot, settling time, creeping\n• Rudder: how hard it works, constant offset\n\nThen you get one clear recommendation per speed range, such as lower rudder gain or more counter rudder.\n\nBoatSync is coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p19-battery-winter",
+    "when": "2027-01-05T18:00:00+00:00",
+    "type": "carousel",
+    "media": [
+      "m/p19-battery-winter/1.jpg",
+      "m/p19-battery-winter/2.jpg",
+      "m/p19-battery-winter/3.jpg"
+    ],
+    "caption": "Laying up for the winter? Don't leave your lithium bank at 100 %.\n\nLiFePO4 batteries age fastest when stored full. Before you leave the boat:\n\n• Charge or discharge to 40 to 60 %\n• Switch off standby loads, put the BMS to sleep if it can\n• Don't charge below 0 °C unless the battery has a heater\n\nIn spring, check cell balance before the first trip.\n\nBattery Monitor shows all of this on your iPhone via Bluetooth. Now on the App Store.\n\n#sailing #lifepo4 #boatlife #sailboat #yachting"
+  },
+  {
+    "id": "p20-reel-polar",
+    "when": "2027-01-07T18:00:00+00:00",
+    "type": "reel",
+    "media": [
+      "m/p20-reel-polar/reel-03-polar.mp4"
+    ],
+    "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
   }
 ]

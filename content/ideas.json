@@ -1,0 +1,85 @@
+[
+  {
+    "id": "p16-dock-check",
+    "when": "2026-12-29T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Winter project",
+        "title": "A 10-minute<br>instrument check<br><span class=\"g\">at the dock.</span>",
+        "sub": "No sailing needed. Just the boat, the pier and your plotter.",
+        "gfx": "compass",
+        "gfxBottom": 90
+      },
+      {
+        "kicker": "Check list",
+        "title": "What you can<br><span class=\"g\">check tied up.</span>",
+        "items": [
+          {
+            "t": "Compass",
+            "d": "Compare heading with the pier's direction on the chart"
+          },
+          {
+            "t": "Depth offset",
+            "d": "Below keel, waterline or transducer? Know which one you see"
+          },
+          {
+            "t": "Wind sensor",
+            "d": "Bow into the wind: AWA should read close to 0°"
+          }
+        ]
+      },
+      {
+        "kicker": "Next season",
+        "title": "The rest<br><span class=\"g\">under sail.</span>",
+        "sub": "Log, AWA and TWA need real sailing. BoatSync records it in the background and does the math.",
+        "gfx": "tiles",
+        "gfxOpt": {
+          "n": 6
+        },
+        "gfxBottom": 130
+      }
+    ],
+    "caption": "A winter project that takes 10 minutes: check your instruments at the dock.\n\n• Compass: compare your heading with the pier's direction on the chart\n• Depth: find out if your display shows depth below keel, waterline or transducer\n• Wind: with the bow into the wind, AWA should read close to 0°\n\nLog, AWA and TWA need real sailing. BoatSync records a normal day on the water and tells you what to correct.\n\nComing soon to the App Store.\n\n#sailing #sailboat #marineelectronics #sailingtips #yachting"
+  },
+  {
+    "id": "p18-depth-offset",
+    "when": "2027-01-03T18:00:00+00:00",
+    "type": "carousel",
+    "slides": [
+      {
+        "kicker": "Depth",
+        "title": "2.5 m of water.<br>But <span class=\"r\">below what?</span>",
+        "sub": "Your depth sounder measures from the transducer. What it shows depends on one setting.",
+        "gfx": "boat",
+        "gfxBottom": 30
+      },
+      {
+        "kicker": "The offset",
+        "title": "Three ways<br>to read depth.",
+        "items": [
+          {
+            "t": "Below transducer",
+            "d": "The raw value, often the factory setting"
+          },
+          {
+            "t": "Below keel",
+            "d": "Negative offset: what you need when it gets shallow"
+          },
+          {
+            "t": "Below waterline",
+            "d": "Positive offset: matches the chart"
+          }
+        ]
+      },
+      {
+        "kicker": "BoatSync",
+        "title": "Know what<br><span class=\"g\">you're looking at.</span>",
+        "sub": "BoatSync shows which reference your depth uses and helps you set the offset right.",
+        "gfx": "apps",
+        "gfxBottom": 200
+      }
+    ],
+    "caption": "Your depth shows 2.5 m. Below what?\n\nThe sounder measures from the transducer. Whether you see depth below the transducer, below the keel or below the waterline depends on one offset setting. Many boats still run the factory value.\n\n• Below keel: negative offset, best when it gets shallow\n• Below waterline: positive offset, matches the chart\n\nCheck yours before next season.\n\nComing soon to the App Store.\n\n#sailing #sailboat #marineelectronics #sailingtips #yachting"
+  }
+]
