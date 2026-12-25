@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(barlow.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0a0f16}
+canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<img id="i1" src="4_history.jpg" style="display:none"><img id="i2" src="3_cells.jpg" style="display:none">
+<img id="i3" src="1_overview.jpg" style="display:none"><img id="logo" src="icon.png" style="display:none">
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+const G='#2fd39a',B='#3cc0f5',O='#ffa31a',R='#ff5a5a',M='#8a97a6',BG='#0a0f16',CARD='#121a24';
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=t=>1-Math.pow(1-cl(t),3);
+const back=t=>{t=cl(t);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2)};
+function bg(){const g=x.createRadialGradient(540,700,50,540,700,1300);g.addColorStop(0,'#14222f');g.addColorStop(1,BG);x.fillStyle=g;x.fillRect(0,0,1080,1920)}
+function txt(s,X,Y,size,col,w=800,al='left',font='Inter'){x.font=`${w} ${size}px ${font}`;x.fillStyle=col;x.textAlign=al;x.fillText(s,X,Y)}
+function rr(X,Y,W,H,r,f){x.beginPath();x.roundRect(X,Y,W,H,r);x.fillStyle=f;x.fill()}
+function brand(a=1){x.globalAlpha=a;const l=document.getElementById('logo');x.drawImage(l,72,90,60,60);txt('boatsync',150,134,36,'#fff',700);x.font='700 36px Inter';const bw=x.measureText('boatsync').width;txt('.cloud',150+bw+4,134,36,M,500);x.globalAlpha=1}
+
+// SoC over 7 days: discharge at night/day, charge by solar/shore -> sawtooth with events
+const N=700,soc=[],ev=[];
+(function(){let v=92;for(let i=0;i<N;i++){const d=i/100,ph=d%1;
+ const depth=[0.85,0.6,1.0,0.7,0.95,0.55,0.8][Math.floor(d)];if(ph<0.68){v-=depth+0.15*Math.sin(i*.3)}else{v+=2.4; if(v>=99.5){v=100}}
+ v=cl(v,18,100);soc.push(v)}
+ for(let i=1;i<N;i++){if(soc[i]>soc[i-1]+0.2&&soc[i-1]<=soc[i-2]+0.01)ev.push([i,'Charging started at '+Math.round(soc[i-1])+' %',O]);
+  if(soc[i]>=100&&soc[i-1]<100)ev.push([i,'Fully charged',G])}})();
+
+function sceneHook(t){ // 0-2.4
+ bg();const words=[['Your battery','#fff'],['has a','#fff'],['history.',G]];
+ words.forEach((w,k)=>{const s=t-0.25-k*0.45;if(s<0)return;const p=back(s/0.35);
+  x.save();x.translate(540,780+k*190);x.scale(1+(1-p)*0.6,1+(1-p)*0.6);x.globalAlpha=cl(s/0.15);txt(w[0],0,0,150,w[1],900,'center');x.restore()});
+ if(t>1.45&&t<1.6){x.fillStyle='rgba(47,211,154,.18)';x.fillRect(0,0,1080,1920)}
+ x.globalAlpha=1;brand(cl(t/0.4));
+}
+function sceneChart(t){ // 2.4-7.4 local 0-5
+ bg();brand();
+ const X0=70,X1=1010,Y0=720,Y1=1380;
+ txt('7 DAYS · EVERY 10 SECONDS',72,330,34,G,700);
+ const prog=ease(t/4.2),n=Math.max(2,Math.floor(prog*(N-1)));
+ const cur=soc[n];
+ x.font='600 260px Barlow';x.fillStyle='#fff';x.textAlign='left';x.fillText(Math.round(cur),66,600);
+ const w=x.measureText(Math.round(cur)).width;txt('%',80+w,600,110,M,600,'left','Barlow');
+ const charging=soc[n]>soc[n-1]+0.05;rr(640,470,370,90,45,charging?'rgba(255,163,26,.15)':'rgba(60,192,245,.12)');
+ txt(soc[n]>=100?'Full':charging?'Charging':'Discharging',825,530,40,soc[n]>=100?G:charging?O:B,700,'center');
+ rr(40,Y0-60,1000,Y1-Y0+150,36,CARD);
+ x.strokeStyle='#223040';x.lineWidth=2;for(const v of [25,50,75,100]){const y=Y1-(v/100)*(Y1-Y0);x.beginPath();x.moveTo(X0,y);x.lineTo(X1,y);x.stroke();txt(v+'',X1,y-8,24,'#5d6d7e',500,'right')}
+ const px=i=>X0+(X1-X0)*i/(N-1),py=v=>Y1-(v/100)*(Y1-Y0);
+ const gr=x.createLinearGradient(0,Y0,0,Y1);gr.addColorStop(0,'rgba(47,211,154,.35)');gr.addColorStop(1,'rgba(47,211,154,0)');
+ x.beginPath();x.moveTo(px(0),Y1);for(let i=0;i<=n;i++)x.lineTo(px(i),py(soc[i]));x.lineTo(px(n),Y1);x.fillStyle=gr;x.fill();
+ x.beginPath();for(let i=0;i<=n;i++){i?x.lineTo(px(i),py(soc[i])):x.moveTo(px(i),py(soc[i]))}x.strokeStyle=G;x.lineWidth=7;x.shadowColor=G;x.shadowBlur=24;x.stroke();x.shadowBlur=0;
+ x.beginPath();x.arc(px(n),py(cur),14,0,7);x.fillStyle='#fff';x.fill();
+ for(let d=0;d<7;d++)txt(['Mon','Tue','Wed','Thu','Fri','Sat','Sun'][d],X0+(X1-X0)*(d+0.5)/7,Y1+56,26,'#5d6d7e',500,'center');
+ txt('Example values',540,1840,26,'#5d6d7e',500,'center');
+ // event chips: show last 2 passed
+ const passed=ev.filter(e=>e[0]<=n).slice(-2);
+ passed.forEach((e,k)=>{const age=(n-e[0])/(N*0.04);const p=back(cl(age));const y=1560+k*120;
+  x.save();x.translate(540,y);x.scale(p,p);rr(-440,-48,880,96,48,'#18222e');x.beginPath();x.arc(-390,0,14,0,7);x.fillStyle=e[2];x.fill();txt(e[1],-355,13,38,'#fff',600);x.restore()});
+}
+function sceneCycles(t){ // local 0-3.2
+ bg();brand();
+ txt('CHARGE CYCLES',540,470,40,G,700,'center');
+ const p=ease(t/1.6),cyc=Math.round(p*142);
+ const sh=Math.sin(t*60)*(1-p)*6;
+ x.font='600 400px Barlow';x.fillStyle='#fff';x.textAlign='center';x.fillText(cyc,540+sh,860);
+ txt('of 3,000+ rated',540,950,48,M,500,'center');
+ const hp=ease((t-0.8)/1.6)*0.97;const cx=540,cy=1300,r=230;
+ x.lineWidth=36;x.lineCap='round';x.strokeStyle='#1c2733';x.beginPath();x.arc(cx,cy,r,0,7);x.stroke();
+ x.strokeStyle=G;x.shadowColor=G;x.shadowBlur=30;x.beginPath();x.arc(cx,cy,r,-Math.PI/2,-Math.PI/2+hp*2*Math.PI);x.stroke();x.shadowBlur=0;
+ x.font='600 150px Barlow';x.fillStyle='#fff';x.fillText(Math.round(hp*100)+'%',cx,cy+50);txt('state of health',cx,cy+120,36,M,500,'center');
+ if(t>2.2){const a=cl((t-2.2)/0.3);x.globalAlpha=a;txt('Plenty of life left.',540,1700,64,'#fff',800,'center');x.globalAlpha=1}
+ txt('Example values',540,1840,26,'#5d6d7e',500,'center');
+}
+function scenePhones(t){ // local 0-3.6
+ bg();brand();
+ const imgs=['i1','i2','i3'],caps=['7-day history','Every cell','Live at a glance'],seg=1.2;
+ const k=Math.min(2,Math.floor(t/seg)),s=t-k*seg;const im=document.getElementById(imgs[k]);
+ const p=back(s/0.35),sc=0.78+0.04*(s/seg)+(1-p)*0.25;
+ const W=937*sc,H=2008*sc*0.82;
+ x.save();x.translate(540,1080+(1-ease(s/0.3))*300);x.rotate((1-ease(s/0.35))*(k%2?0.08:-0.08));
+ rr(-W/2-14,-H/2-14,W+28,H+28,70,'#2a3644');x.beginPath();x.roundRect(-W/2,-H/2,W,H,58);x.clip();
+ x.drawImage(im,0,0,937,2008*0.82,-W/2,-H/2,W,H);x.restore();
+ txt(caps[k],540,330,72,'#fff',800,'center');
+}
+function sceneEnd(t){ // local 0-2.8
+ bg();const l=document.getElementById('logo');const p=back(t/0.45);
+ x.save();x.translate(540,640);x.scale(p,p);x.drawImage(l,-110,-110,220,220);x.restore();
+ x.globalAlpha=cl((t-0.25)/0.3);txt('Battery Monitor',540,920,110,'#fff',900,'center');
+ x.globalAlpha=cl((t-0.55)/0.3);txt('Now on the App Store',540,1030,64,G,800,'center');
+ x.globalAlpha=cl((t-0.9)/0.3);rr(290,1180,500,110,55,G);txt('Link in bio',540,1254,52,BG,800,'center');
+ txt('No cloud. No account. Read-only.',540,1460,40,M,500,'center');x.globalAlpha=1;
+}
+const T=[[2.4,sceneHook],[5,sceneChart],[3.2,sceneCycles],[3.6,scenePhones],[2.8,sceneEnd]];
+const TOTAL=T.reduce((a,b)=>a+b[0],0);
+function render(t){let s=0;for(const [d,f] of T){if(t<s+d||f===sceneEnd){x.clearRect(0,0,1080,1920);f(t-s);
+ const into=t-s;if(into<0.12&&s>0){x.fillStyle=`rgba(255,255,255,${(0.12-into)/0.12*0.5})`;x.fillRect(0,0,1080,1920)}return}s+=d}}
+window.TOTAL=TOTAL;
+</script></body></html>
