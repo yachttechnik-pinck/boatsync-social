@@ -342,7 +342,8 @@
     "when": "2026-12-10T18:00:00+00:00",
     "type": "reel",
     "video": "reel-01-twa-wrong-EN.mp4",
-    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting"
+    "caption": "Wind shifts after every tack? It doesn't. Your TWA is wrong.\n\nIf your true wind direction (TWD) jumps a few degrees on every tack, your instruments are calculating true wind wrong. Usual suspects: wind sensor alignment, upwash or the TWA table.\n\nHow to find it:\n1. Record a normal day of sailing with BoatSync\n2. Calibrate › TWA: the app analyses every tack\n3. Enter the correction in your chartplotter\n\nSend this to your helmsman.\n\n#sailing #sailboatracing #sailingtips #marineelectronics #yachting",
+    "topic": "Reel: TWA is wrong"
   },
   {
     "id": "p08-log",
@@ -682,7 +683,8 @@
     "type": "reel",
     "video": "reel-02-battery-launch.mp4",
     "from": "p15-battery-launch",
-    "caption": "Battery Monitor is on the App Store.\n\nYour lithium batteries on your iPhone: charge, current, cells, cycles. Via Bluetooth, no cloud, no account.\n\nSearch for \"Battery Monitor boatsync\". Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting"
+    "caption": "Battery Monitor is on the App Store.\n\nYour lithium batteries on your iPhone: charge, current, cells, cycles. Via Bluetooth, no cloud, no account.\n\nSearch for \"Battery Monitor boatsync\". Link in bio.\n\n#sailing #lifepo4 #boatlife #vanlife #yachting",
+    "topic": "Reel: Battery Monitor on the App Store"
   },
   {
     "id": "p18-autopilot",
@@ -777,6 +779,7 @@
     "type": "reel",
     "video": "reel-03-polar.mp4",
     "from": "p16-polar",
-    "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting"
+    "caption": "Your boat's real polar, built from your own sailing days. Live target speed on deck, export as .pol for your plotter.\n\nBoatSync. Coming soon to the App Store.\n\n#sailing #sailboatracing #marineelectronics #sailingtips #yachting",
+    "topic": "Reel: Your boat's real polar"
   }
 ]
