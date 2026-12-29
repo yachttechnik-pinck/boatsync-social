@@ -21,7 +21,7 @@ Englisch, ohne Emojis. Zeiten Berliner Zeit. Bilder in `docs/m/<ID>/`.
 | Di 22.12. 19:00 (gepostet) | p11-logbook | Bild | Your season in data. |
 | Do 24.12. 19:24 (gepostet) | p12-next | Bild | What should we build next? |
 | So 27.12. 19:24 (gepostet) | p15-battery-launch | Karussell (4) | Battery Monitor is on the App Store. |
-| Di 29.12. 19:00 | p16-polar | Karussell (4) | Your boat's real polar. |
+| Di 29.12. 19:00 (gepostet) | p16-polar | Karussell (4) | Your boat's real polar. |
 | Do 31.12. 19:00 | p17-reel-battery | Reel | Reel: Battery Monitor on the App Store |
 | So 03.01. 19:00 | p18-autopilot | Karussell (3) | Is your pilot snaking? |
 | Di 05.01. 19:00 | p21-battery-cycles | Karussell (4) | How many cycles has your battery done? |
